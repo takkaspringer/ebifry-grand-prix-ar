@@ -116,9 +116,10 @@ export const GRID_SLOTS: { arc: number; lat: number }[] = [
 // gold centre, silver at podium-local +X, bronze at -X). Step-top heights estimated from the 2.0 cm aabb.
 export const PODIUM_LOCAL = { x: -21, y: 0, z: 0 };
 export const PODIUM_SPOTS: { x: number; y: number; z: number }[] = [
-    { x: -21, y: 2.0, z: 0 }, // 1st
-    { x: -18, y: 1.5, z: 0 }, // 2nd (silver, +X block)
-    { x: -24, y: 1.1, z: 0 }, // 3rd (bronze, -X block)
+    // Podium sits behind the base (DioramaRoot local -7.5, 0, -14) so it stays inside the start view.
+    { x: -7.5, y: 2.0, z: -14 }, // 1st
+    { x: -4.5, y: 1.5, z: -14 }, // 2nd (+X block)
+    { x: -10.5, y: 1.1, z: -14 }, // 3rd (-X block)
 ];
 
 // ---------------------------------------------------------------------------

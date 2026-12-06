@@ -1,6 +1,7 @@
 # LEAF results — Ebifry GP done criteria (Lens Studio Preview)
 
 Run date: 2026-12-06 · Lens Studio 5.25.1 · Leaf.lspkg · target: Preview (no device run)
+Re-run after final layout fixes (standings/podium/results placement, control row hidden in race): c1–c5 all PASS (2026-12-06).
 Scenarios: `Assets/Tests/Leaf/` (registered in `LeafIndex.ts`, attached to root SceneObject `LeafIndex`).
 "Real pinch" = `LeafHandInteractor.get("right").trigger(...)` on the UIKit button's Interactable.
 

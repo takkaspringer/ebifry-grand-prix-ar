@@ -40,3 +40,8 @@ See `devpost/LEAF_RESULTS.md` for the automated LEAF test results for each done 
 
 ## How it was made
 Planned with the Devpost Learn **plan-lens** skill (`devpost/design-brief.md`). Built with Snap's **CLAD** agents in Claude Code through the **Lens Studio MCP** in Lens Studio 5.25.1, using **InteractionKit 4.0.0** and **UIKit 4.0.0**. Tested with **LEAF**. See `devpost/ASSETS_AND_LICENSES.md` for where every asset came from and what to disclose.
+
+## Screenshots (real Lens Studio Preview captures)
+| Pre-race | Racing (P1 selected, Giant Ebifry active) | Finish |
+|---|---|---|
+| ![](devpost/media/01_prerace.png) | ![](devpost/media/02_racing_selected.png) | ![](devpost/media/03_finish_podium.png) |

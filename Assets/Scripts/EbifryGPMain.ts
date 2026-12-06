@@ -491,6 +491,7 @@ export class EbifryGPMain extends BaseScriptComponent {
             this.boardsUI.hideCountdown();
             this.boardsUI.showResults(RACER_LABELS[order[0]] + " WINS!", rows);
             this.boardsUI.setLapTime(this.sim.cfg.laps, this.sim.cfg.laps, formatTime(this.finishTimes[order[0]]));
+            this.boardsUI.setLapTimeVisible(false); // results panel replaces the lap board
         }
         if (this.racerTagsUI) {
             this.racerTagsUI.hideInfoCard();
