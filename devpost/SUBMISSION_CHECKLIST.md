@@ -11,7 +11,7 @@ The official pages returned 403 to automated fetches, so check every item agains
 | LEAF tests for the done criteria | ✅ 5/5 PASS (`devpost/LEAF_RESULTS.md`) |
 | Preview screenshots | ✅ `devpost/media/*.png` + before/after in `devpost/media/before_after/` |
 | Photoreal polish docs | ✅ `BEFORE_AFTER.md`, `ASSET_MANIFEST.md`, `PERFORMANCE_REPORT.md`, `MESHY_CREDIT_LOG.md` |
-| Lens size within the Specs limit | ⚠️ **not measured**: check in Lens Studio's Publish panel (see `PERFORMANCE_REPORT.md`) |
+| Lens size within the Specs limit | ⚠️ **not measured** (the source assets are about 16 MB after the audio cut in rc2). Check it in Lens Studio's Publish panel; see `PERFORMANCE_REPORT.md` |
 | English description | ✅ `devpost/DESCRIPTION_EN.md` (paste into Devpost) |
 | README / tech overview | ✅ `README.md` |
 | Asset licenses + pre-existing work / AI disclosure | ✅ `devpost/ASSETS_AND_LICENSES.md` (check against the rules) |

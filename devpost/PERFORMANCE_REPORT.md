@@ -15,17 +15,25 @@
 Uncompressed texture memory of the new models and ground sets is about 53 MB as RGBA8. Lens Studio compresses textures for the device, so the real figure is lower, but it has **not been measured**. If the device runs slowly, the first steps are to drop the fountain and Sogakudo textures to 512 (`tools/blender/optimize_glb.py --tex 512`) and then the SPECS item-box mesh.
 
 ## Lens size
-Not measured. The Editor API has no export call that reports bundle size, and a Specs publish was not run. Estimated from the on-disk assets referenced by the scene:
+**Not measured.** The Lens Studio MCP has no Publish / Project Info panel, and the Editor API has no export call that reports the bundle size. A Specs publish was not run.
+
+Audio was reduced on 2026-12-07 (rc2): every WAV went from 44.1 kHz stereo to 22.05 kHz mono with the same file names and asset IDs. Total audio went from 8.9 MB to **2.2 MB**. The originals are kept outside the repo in `SFX_original_44k/`.
+
+Estimate from on-disk files that the scene, prefabs, materials or scripts actually reference (asset IDs taken from the `.meta` files):
 
 | Assets | Size |
 |---|---|
-| SPECS meshes still used | ≈ 10.3 MB |
-| Meshy models | ≈ 3.7 MB |
-| ground textures | ≈ 1.8 MB |
-| audio (WAV) | ≈ 12 MB |
-| packages | extra |
+| SPECS meshes still used (Kokaido, library, tower, rose beds, bridge, gate) | ≈ 8.8 MB |
+| Meshy models (racer, fountain, Sogakudo, sakura, trophy) | ≈ 3.7 MB |
+| ground PBR textures | ≈ 1.1 MB |
+| audio (WAV, after rc2) | ≈ 2.2 MB |
+| **source total** | **≈ 16 MB** + packages |
 
-**Check the size in Lens Studio's Publish / Project Info panel before submitting.** If it is over the Specs limit, convert the music WAVs to compressed audio first; that is the biggest item.
+Assets that nothing references (the old SPECS fountain, Sogakudo, sakura, podium and item-box GLBs, about 7.4 MB) are left in the project. Lens Studio normally packs only referenced assets, but this was not confirmed. Lens Studio re-encodes textures, so the real bundle can differ in either direction.
+
+**Check the size in Lens Studio's Publish panel before submitting.** If it is still too large, the next steps are, in order:
+1. Delete the unreferenced GLBs listed above.
+2. Re-run the 6 remaining SPECS meshes through `tools/blender/optimize_glb.py --tex 512` (about 1.4 MB → 0.3 MB each).
 
 ## Preview observations
 - The Lens starts with no errors (`RunAndCollectLogs`). The only warnings are two deprecation warnings from the UIKit text package.

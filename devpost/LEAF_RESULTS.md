@@ -24,3 +24,8 @@ None in game logic.
 - "World-fixed while the camera moves" was checked only as pose stability over time with no input; camera motion was not simulated.
 - Audio/VFX (SFX, sparks, confetti, fanfare) were not asserted — state/log evidence only.
 - No Specs device run (preview only).
+
+## rc2 re-run (2026-12-07, after the audio change)
+- c1, c2, c3 and c5: PASS on the first run.
+- c4: PASS on the second run. The first run failed `after < before` with 11 vs 11 km/h: the frozen target had already been slowed to 11 km/h by a tartar spin a moment earlier, so it could not drop further. This is a timing flake from random item interactions, not a game bug.
+- Before the runs, two calls timed out until Preview 1 was refreshed (LEAF bridge). After that every run started normally.

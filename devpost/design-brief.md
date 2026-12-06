@@ -137,3 +137,7 @@ This addendum does not change the approved brief above. It records what was poli
   - A future "Live Spectator" Lens mode could open a `wss://` socket (Specs InternetModule / WebSocket), follow the state messages, and map each racer's course x/z onto the Lens diorama with the same transform `CourseData.ts` uses.
   - That needs: a spectator-only message on the server, a stable public WSS URL, and Specs device testing.
   - Effort is estimated at 1–2 days. It is left as future work and is not claimed anywhere in the submission.
+
+## Addendum 2 (2026-12-07): link to the normal version
+- The normal (browser) version now has a read-only `spectator` role and a live 3D spectator page `/watch` (branch `polish/multiplayer`). Its state frames use the same `course.json` metres as this Lens.
+- **The Specs live spectator mode is not implemented.** It needs `InternetModule` WebSocket over `wss://` with a valid certificate (a public tunnel), plus device testing. That could not be done reliably before the deadline. The submitted Lens is the stand-alone CPU table race. The design is in the normal-version repo `Docs/SPECS_LIVE_LINK.md`.
