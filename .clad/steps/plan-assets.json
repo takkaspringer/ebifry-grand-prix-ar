@@ -1,0 +1,72 @@
+{
+  "step": "plan-assets",
+  "status": "ok",
+  "errors": [],
+  "deviations": [
+    "Mesh count is 11 (the binding list names 11 props); aim of <=10 exceeded by one. All are static (animate: no) and small, so they stay lightweight.",
+    "VictoryFanfare is typed music (pitched brass phrase -> /build-music) rather than sfx.",
+    "A second music track FinalLapMusic (same key/progression, faster and denser) carries the final-lap lift, because a runtime tempo change on one loop is not available."
+  ],
+  "retries": 0,
+  "tier": "mechanics-driven",
+  "theme": {
+    "style": "stylized miniature scale model, clean low-poly, soft matte finish, crisp readable silhouettes",
+    "palette": "fresh spring green, cherry-blossom pink, warm sandstone beige, terracotta brick red, white, golden fried-batter yellow, sky blue accents",
+    "mood": "festive, lively, bright and sunny"
+  },
+  "assets": [
+    { "type": "mesh", "name": "FountainTower", "description": "Roman-style stone fountain tower: round shallow basin with a light-blue water surface, a tall tiered column tower of sandstone pillars and arches rising from the centre, small domed cap, ornate but chunky", "animate": "no", "rest": "upright", "target_size_cm": { "x": 2.6, "y": 3.2, "z": 2.6 } },
+    { "type": "mesh", "name": "SogakudoBandstand", "description": "open-sided octagonal bandstand pavilion: eight slender white columns on a low round stone plinth, green-patina domed roof with a small finial, airy and clearly hollow between columns", "animate": "no", "rest": "upright", "target_size_cm": { "x": 2.4, "y": 2.4, "z": 2.4 } },
+    { "type": "mesh", "name": "SakuraTree", "description": "cherry blossom tree in full bloom: short dark brown trunk splitting into a few branches, big rounded fluffy canopy of soft pink blossom clusters, wider than tall, a few petals at the canopy edge", "animate": "no", "rest": "upright", "target_size_cm": { "x": 2.0, "y": 2.2, "z": 2.0 } },
+    { "type": "mesh", "name": "RoseFlowerBed", "description": "low rectangular raised flower bed with a sandstone brick rim, packed with rounded rose bushes in deep green dotted with red, pink and white roses, wide and squat", "animate": "no", "rest": "upright", "target_size_cm": { "x": 2.4, "y": 0.8, "z": 1.6 } },
+    { "type": "mesh", "name": "ArchedBridge", "description": "small arched footbridge: one smooth semicircular stone arch spanning lengthwise, pale sandstone deck rising and falling over the arch, low white railings along both sides, short steps at each end", "animate": "no", "rest": "upright", "target_size_cm": { "x": 3.2, "y": 1.2, "z": 1.4 } },
+    { "type": "mesh", "name": "KokaidoHall", "description": "historic 1930s public hall: symmetrical terracotta-brick facade with a tall square central clock-less tower topped by a pyramidal roof, cream stone trim, rows of tall arched windows, grand entrance steps", "animate": "no", "rest": "upright", "target_size_cm": { "x": 3.6, "y": 3.4, "z": 2.4 } },
+    { "type": "mesh", "name": "LibraryBuilding", "description": "modern low-rise library building: two stacked beige concrete boxes, upper box overhanging, long horizontal bands of light-blue glass windows, flat roof with a small green roof garden edge", "animate": "no", "rest": "upright", "target_size_cm": { "x": 3.4, "y": 2.0, "z": 2.4 } },
+    { "type": "mesh", "name": "StationAiTower", "description": "sleek contemporary innovation-hub tower: tall slim rectangular block with a white grid facade over sky-blue glass, slightly stepped upper floors, plain unmarked surfaces", "animate": "no", "rest": "upright", "target_size_cm": { "x": 2.6, "y": 4.0, "z": 2.0 } },
+    { "type": "mesh", "name": "StartFinishGate", "description": "racing start/finish gantry arch: two sturdy white posts joined by a wide overhead beam wrapped in a black-and-white checkered banner, red accent stripes on the posts, wide open span between posts", "animate": "no", "rest": "upright", "target_size_cm": { "x": 3.4, "y": 2.4, "z": 0.4 } },
+    { "type": "mesh", "name": "Podium", "description": "three-step winners podium in one piece: tall gold centre block, medium silver block on the left, lowest bronze block on the right, flat tops, white trim edges, chunky and clean", "animate": "no", "rest": "upright", "target_size_cm": { "x": 9.0, "y": 2.0, "z": 3.2 } },
+    { "type": "mesh", "name": "ItemBox", "description": "game item box: rounded-edge cube with glossy golden faces, a big white question mark embossed on each side face, rainbow-striped bevelled edges", "animate": "no", "rest": "upright", "target_size_cm": { "x": 1.0, "y": 1.0, "z": 1.0 } },
+
+    { "type": "sfx", "name": "CountdownBeep", "description": "short clean electronic countdown beep, mid pitch, 0.15 s" },
+    { "type": "sfx", "name": "GoHorn", "description": "bright higher-pitched start beep with a short rising tail, energetic GO signal, 0.5 s" },
+    { "type": "sfx", "name": "ItemPickup", "description": "quick sparkly pickup chirp, rising glitter, 0.3 s" },
+    { "type": "sfx", "name": "BoostWhoosh", "description": "airy accelerating whoosh with a light sizzle, like hot oil, 0.6 s" },
+    { "type": "sfx", "name": "BarrierShimmer", "description": "soft shimmering shield hum with a crystalline sparkle, 0.6 s" },
+    { "type": "sfx", "name": "LemonZap", "description": "sharp zesty electric zap with a fizzy crackle tail, 0.4 s" },
+    { "type": "sfx", "name": "TartarSplat", "description": "wet cartoon splat, soft and squishy, 0.3 s" },
+    { "type": "sfx", "name": "GiantBoing", "description": "deep bouncy boing that swells upward, playful, 0.6 s" },
+    { "type": "sfx", "name": "FreezeCrackle", "description": "icy crackle and frost tinkle, cold glassy texture, 0.5 s" },
+    { "type": "sfx", "name": "OvertakeBlip", "description": "tiny quick two-tone upward blip, subtle, 0.15 s" },
+    { "type": "sfx", "name": "LeadChangeChime", "description": "bright three-note bell chime, short and clear, 0.5 s" },
+    { "type": "sfx", "name": "FinalLapSting", "description": "short dramatic rising synth sting with a cymbal swell, exciting, 1.2 s" },
+    { "type": "sfx", "name": "FinishWhistle", "description": "referee-style finish whistle blast, two short toots, 0.8 s" },
+    { "type": "sfx", "name": "UiClick", "description": "short crisp soft UI click, 0.05 s" },
+
+    { "type": "music", "name": "BackgroundMusic", "description": "light upbeat race loop for a cheerful table-top racing game: bouncy synth-pop, I-V-vi-IV in D major, plucky lead motif with staccato bass and tight kick/snare/hi-hat, 132 BPM, 16 bars (~29 s) seamless loop, mixed low and well under SFX so beeps and item cues stay readable" },
+    { "type": "music", "name": "FinalLapMusic", "description": "final-lap variant of the race loop: same D major I-V-vi-IV and motif, 148 BPM, denser 16th hi-hats, octave-doubled lead, added driving bass, 8 bars (~13 s) seamless loop, slightly louder than BackgroundMusic but still under SFX" },
+    { "type": "music", "name": "VictoryFanfare", "description": "short triumphant victory fanfare: bright brass-like synth arpeggio up the D major triad resolving to a held tonic chord with a snare roll and cymbal crash, 120 BPM, about 3 s, one-shot" },
+
+    { "type": "icon", "name": "play_arrow", "description": "START race button" },
+    { "type": "icon", "name": "add", "description": "scale up (+) button" },
+    { "type": "icon", "name": "remove", "description": "scale down (-) button" },
+    { "type": "icon", "name": "refresh", "description": "RESET position/scale button" },
+    { "type": "icon", "name": "replay", "description": "RETRY race button" },
+    { "type": "icon", "name": "open_with", "description": "move/drag handle on the diorama base" },
+
+    { "type": "ui", "name": "EbifryGPUI", "description": "Diorama-anchored spatial UI for EBIFRY GRAND PRIX AR (all light, no dark panels, never head-locked)", "elements": [
+      { "element": "hud-panel", "name": "titlePanel", "description": "Pre-race title card behind the base with course name and short English instructions; hidden on START", "labels": ["EBIFRY GRAND PRIX AR", "Tsuruma Park Circuit", "Pinch START to race. Pinch a marker or a standings row to follow a racer. +/- to resize, drag the handle to move."], "container": "frame" },
+      { "element": "hud-panel", "name": "lapTimeBoard", "description": "Lap and race-time board behind the base, shown during the race", "labels": ["LAP 3/3", "1:12.4"], "container": "frame" },
+      { "element": "list", "name": "standingsPanel", "description": "Compact standings right of the base, ~8 cm wide, 4 pinchable rows (position, racer, colour dot, lap); rows flash on overtakes; selected row highlighted", "labels": ["STANDINGS", "1  P1  RED  LAP 3", "2  P2  BLUE  LAP 3", "3  P3  YELLOW  LAP 3", "4  P4  GREEN  LAP 3"], "container": "frame" },
+      { "element": "button-row", "name": "preRaceControls", "description": "Front control row tilted toward user, ~4 cm square buttons: START, -, +, RESET plus current scale readout; shown pre-race (START, -, + hidden after start)", "labels": ["START", "-", "+", "RESET", "x1.25"], "container": "frame" },
+      { "element": "button-row", "name": "postRaceControls", "description": "Front control row after finish: RETRY and RESET (~4 cm square)", "labels": ["RETRY", "RESET"], "container": "frame" },
+      { "element": "button", "name": "moveHandle", "description": "Grab bar on the base's front edge with open_with icon; drag moves the diorama on the tabletop plane; disabled during the race", "labels": ["MOVE"], "container": "none" },
+      { "element": "button", "name": "racerMarker", "description": "Small pinchable player tag floating above each racer in its colour (one per racer, P1-P4); collider larger than visual", "labels": ["P4"], "container": "none" },
+      { "element": "hud-panel", "name": "racerInfoCard", "description": "Billboarded info card ~3 cm above the selected racer: position, speed, held/active item; hidden when none selected and after finish", "labels": ["P2  RANK 1", "32 km/h", "ITEM: FRESH-FRIED BOOST"], "container": "frame" },
+      { "element": "popup", "name": "itemPopup", "description": "Transient item label above the racer that triggered an item, auto-hides after 1-3 s (pooled, one per racer)", "labels": ["P3 FRESH-FRIED BOOST!", "BATTER BARRIER", "LEMON SHOCK", "TARTAR TRAP", "GIANT EBIFRY", "FROZEN EBIFRY", "BLOCKED!"], "container": "none" },
+      { "element": "banner", "name": "countdownBanner", "description": "Big centred countdown above the diorama centre", "labels": ["3", "2", "1", "GO!"], "container": "none" },
+      { "element": "banner", "name": "finalLapBanner", "description": "Temporary FINAL LAP banner above the diorama centre", "labels": ["FINAL LAP!"], "container": "none" },
+      { "element": "dialog", "name": "resultsPanel", "description": "FINISH / RESULTS panel above the diorama centre: winner announcement, final order and finish times; starts hidden", "labels": ["FINISH!", "WINNER: P3 YELLOW", "1  P3  1:12.4", "2  P1  1:13.0", "3  P2  1:14.8", "4  P4  1:16.2 (est.)"], "container": "frame" },
+      { "element": "label", "name": "virtualTableLabel", "description": "Small light label on the virtual table's front edge marking the preview stand-in", "labels": ["VIRTUAL TABLE (preview stand-in)"], "container": "none" }
+    ]}
+  ]
+}

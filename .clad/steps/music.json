@@ -1,0 +1,18 @@
+{
+  "step": "music",
+  "status": "VERIFY_TOOL_MISSING",
+  "errors": ["ffmpeg not on PATH, so the skill's ffmpeg volumedetect gate could not run. Peaks below were measured by a node PCM scan of the written WAVs."],
+  "deviations": [
+    "All three pieces come from one script, tempAssetGen/gen_music_race_set.js, so they share the D-major I-V-vi-IV harmony and the lead motif (composeChords seed 588489369).",
+    "Music peaks are set below the skill's -1..-0.1 dB target to keep it under SFX: BackgroundMusic about -6 dB (RMS -26.7 dB), FinalLapMusic about -4.4 dB (RMS -21.4 dB), VictoryFanfare about -1.9 dB.",
+    "Seamless loops: rendered with a 4 s tail, then the tail was folded back onto the start at the exact bar length. Seam sample values match (BG 0.0060/0.0070, FL -0.0739/-0.0726).",
+    "BPMs fixed by the plan (132/148/120), not suggestTempo."
+  ],
+  "retries": 0,
+  "rendered": [
+    {"name": "BackgroundMusic", "path": "E:/game/mirai undokai/Learn_AR_with_SPECS/Learn_AR_with_SPECS/Assets/GeneratedSFX/BackgroundMusic.wav", "duration_s": 29.091, "peak_db": -6.02},
+    {"name": "FinalLapMusic", "path": "E:/game/mirai undokai/Learn_AR_with_SPECS/Learn_AR_with_SPECS/Assets/GeneratedSFX/FinalLapMusic.wav", "duration_s": 12.973, "peak_db": -4.44},
+    {"name": "VictoryFanfare", "path": "E:/game/mirai undokai/Learn_AR_with_SPECS/Learn_AR_with_SPECS/Assets/GeneratedSFX/VictoryFanfare.wav", "duration_s": 3.2, "peak_db": -1.94}
+  ],
+  "failed": []
+}

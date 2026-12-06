@@ -1,0 +1,62 @@
+- !<AssetImportMetadata/f0c846f8-0983-438f-81bc-9139c0941c01>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 9033af88-5cbc-4e7d-aa8c-5d8e83138316
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 9033af88-5cbc-4e7d-aa8c-5d8e83138316
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 78a4cf28-d7e9-4bef-9ca5-78068e5c4198
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/78a4cf28-d7e9-4bef-9ca5-78068e5c4198>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 47e9396e-dc13-42c4-b14e-3aaac1907147
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    fanfareVolume: false
+    finalLapMusicVolume: false
+    musicVolume: false
+    sfxPoolSize: false
+    sfxVolume: false
+    useSpatialAudio: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - musicVolume: 0.250000
+      finalLapMusicVolume: 0.350000
+      sfxVolume: 0.800000
+      fanfareVolume: 0.800000
+      useSpatialAudio: false
+      sfxPoolSize: !<float> 4.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input float musicVolume = 0.25
+    - // @input float finalLapMusicVolume = 0.35
+    - // @input float sfxVolume = 0.8
+    - // @input float fanfareVolume = 0.8
+    - // @input bool useSpatialAudio
+    - // @input float sfxPoolSize = 4

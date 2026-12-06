@@ -1,0 +1,418 @@
+{
+ "step": "mesh",
+ "status": "ok",
+ "errors": [],
+ "deviations": [
+  "All 11 meshes were generated with SPECS outputQuality=compact to keep the diorama props lightweight. Each GLB is about 1.3-1.7 MB.",
+  "Each mesh was normalized per-axis to target_size_cm (--target), so proportions were stretched to match the plan exactly. Largest stretches: FountainTower y about +36%, StationAiTower x/z about +10-25% relative to y.",
+  "SPECS jobs were submitted in 3 chunks (4/4/3) because the service caps a batch at 4.",
+  "Verify captures in the shared Headless Preview were often occluded by sibling probes or other content, so several verifiers fell back to isolated object-mode silhouettes. For symmetric meshes (FountainTower, SogakudoBandstand, SakuraTree, RoseFlowerBed, ArchedBridge, StartFinishGate, ItemBox), the -Z facing comes from the yaw=180 bake convention. KokaidoHall and LibraryBuilding were visually confirmed facing -Z (entrance/overhang facade). For Podium, silver on the viewer's left and bronze on the right were read from the top view.",
+  "LibraryBuilding has cosmetic rainbow texture artifacts at the base of its +Z (rear) face, plus a small glass box on the roof that the description does not mention. Neither was regenerated.",
+  "SakuraTree and StartFinishGate colours were not visually confirmed because their isolated captures were unlit silhouettes. Shape and completeness were confirmed."
+ ],
+ "retries": 0,
+ "meshes": [
+  {
+   "name": "FountainTower",
+   "path": "Assets/GeneratedMeshes/FountainTower.glb",
+   "status": "ok",
+   "backend": "specs",
+   "aabb_cm": [
+    2.6,
+    3.2,
+    2.6
+   ],
+   "aabb_center_offset_cm": [
+    0.0,
+    1.6,
+    0.0
+   ],
+   "aabb_min_cm": [
+    -1.3,
+    0.0,
+    -1.3
+   ],
+   "forward_axis": "-Z",
+   "upright": true,
+   "completeness": "verified",
+   "grounded": true,
+   "normalized": true,
+   "size_warning": false,
+   "preview_verified": true,
+   "notes": "LS capture front view (clean, unoccluded) shows the full subject upright: wide stone base/basin with a ring of green/pink detail, a middle sandstone tier, an arched column tower on top and a light-blue domed cap; not a fragment. Back/left/top captures were occluded by other scene content overlapping the probe's +-6cm cube (an orange '?' block, a box with cyan windows, and an octagonal green platform above) -- probe area is not isolated from scene/sibling geometry; parent may want to check probe spacing. Radially symmetric, so facing is by convention; stamp reads canonical=true, forward_axis=-Z, upright=true, grounded=true. AABB matches target exactly; shape heuristic clean (flat=false, sliver=false). One back capture timed out once then succeeded; one top capture failed to encode once then succeeded. File not modified.",
+   "animation_available": false,
+   "finalization_receipt": {
+    "mesh_name": "FountainTower",
+    "source": "service_collected",
+    "status": "ok",
+    "path": "Assets/GeneratedMeshes/FountainTower.glb"
+   }
+  },
+  {
+   "name": "SogakudoBandstand",
+   "path": "Assets/GeneratedMeshes/SogakudoBandstand.glb",
+   "status": "ok",
+   "backend": "specs",
+   "aabb_cm": [
+    2.4,
+    2.4,
+    2.4
+   ],
+   "aabb_center_offset_cm": [
+    0.0,
+    1.2,
+    0.0
+   ],
+   "aabb_min_cm": [
+    -1.2,
+    0.0,
+    -1.2
+   ],
+   "forward_axis": "-Z",
+   "upright": true,
+   "completeness": "verified",
+   "grounded": true,
+   "normalized": true,
+   "size_warning": false,
+   "preview_verified": true,
+   "notes": "LS capture (scene mode, world-aligned, center (240,-239,0), distance 5): back/front show a complete open-sided pavilion - cream/white columns on a low brown round plinth, green-patina dome with small finial, clearly hollow between columns; top shows an octagonal plan, upright. Radially symmetric so -Z facing holds by convention; stamp canonical=true, forward -Z, grounded (min-Y 0, probe bounds y -240..-237.6). Matches 2.4cm target, shape heuristic clean. Caveat: wider captures (distance 12) and the front/top views also picked up foreign scene content near the probe location (a red-brick building with a tower, plus rainbow/orange/white elements seen through the columns) - these are other scene objects overlapping the probe's capture volume, not part of this GLB (probe bounds are exactly 2.4cm). The parent may want to check probe isolation. Two first-attempt captures (back/top) timed out at 5s and succeeded on retry with 15s.",
+   "animation_available": false,
+   "finalization_receipt": {
+    "mesh_name": "SogakudoBandstand",
+    "source": "service_collected",
+    "status": "ok",
+    "path": "Assets/GeneratedMeshes/SogakudoBandstand.glb"
+   }
+  },
+  {
+   "name": "SakuraTree",
+   "path": "Assets/GeneratedMeshes/SakuraTree.glb",
+   "status": "ok",
+   "backend": "specs",
+   "aabb_cm": [
+    2.0,
+    2.2,
+    2.0
+   ],
+   "aabb_center_offset_cm": [
+    0.0,
+    1.1,
+    0.0
+   ],
+   "aabb_min_cm": [
+    -1.0,
+    0.0,
+    -1.0
+   ],
+   "forward_axis": "-Z",
+   "upright": true,
+   "completeness": "verified",
+   "grounded": true,
+   "normalized": true,
+   "size_warning": false,
+   "preview_verified": true,
+   "notes": "Numeric: AABB 2.0x2.2x2.0 matches target; shape not flat/sliver; stamp canonical=true forward=-Z upright grounded. Runtime probe bounds min y=-240 (= probe origin), so grounded. World-aligned scene-mode captures (front/left/top, back timed out) returned OTHER meshes (buildings, a green octagon) - the shared Headless Preview camera was being raced by concurrent sibling verifiers, so those images were discarded. Fell back to object-mode isolated capture on the identity-rotation probe root (front + top): shows a complete, upright tree - single trunk splitting into branches, big lumpy rounded canopy wider than tall, a few small protrusions at the canopy edge; top view is an irregular round canopy plan. Radially symmetric so facing is by convention (-Z stamp). Caveat: the isolated captures rendered as solid black silhouettes, so pink/brown colors could not be confirmed - parent may want to check the material/texture binding once the scene is lit.",
+   "animation_available": false,
+   "finalization_receipt": {
+    "mesh_name": "SakuraTree",
+    "source": "service_collected",
+    "status": "ok",
+    "path": "Assets/GeneratedMeshes/SakuraTree.glb"
+   }
+  },
+  {
+   "name": "RoseFlowerBed",
+   "path": "Assets/GeneratedMeshes/RoseFlowerBed.glb",
+   "status": "ok",
+   "backend": "specs",
+   "aabb_cm": [
+    2.4,
+    0.8,
+    1.6
+   ],
+   "aabb_center_offset_cm": [
+    0.0,
+    0.4,
+    0.0
+   ],
+   "aabb_min_cm": [
+    -1.2,
+    0.0,
+    -0.8
+   ],
+   "forward_axis": "-Z",
+   "upright": true,
+   "completeness": "verified",
+   "grounded": true,
+   "normalized": true,
+   "size_warning": false,
+   "preview_verified": true,
+   "notes": "Probe confirmed (live bounds 2.4x0.8x1.6, min-Y at probe origin). Clean back (-Z) capture at distance 4: long sandstone/brick rim spanning X with a row of rounded deep-green rose bushes dotted red/pink/white on top, upright, squat - matches description, whole subject. Top capture shows the same roses inside a sandstone rim (partly occluded by an unrelated black silhouette from the shared scene). Front/left captures at distance 12 and front at 4 were contaminated by other scene geometry (buildings/plaza) in the line of sight, and two captures timed out once; not used for judgment. Subject is front/back symmetric so yaw is moot; stamp canonical=true, forward -Z, grounded. Size matches target exactly. Shape heuristic: flat=false, sliver=false.",
+   "animation_available": false,
+   "finalization_receipt": {
+    "mesh_name": "RoseFlowerBed",
+    "source": "service_collected",
+    "status": "ok",
+    "path": "Assets/GeneratedMeshes/RoseFlowerBed.glb"
+   }
+  },
+  {
+   "name": "ArchedBridge",
+   "path": "Assets/GeneratedMeshes/ArchedBridge.glb",
+   "status": "ok",
+   "backend": "specs",
+   "aabb_cm": [
+    3.2,
+    1.2,
+    1.4
+   ],
+   "aabb_center_offset_cm": [
+    0.0,
+    0.6,
+    0.0
+   ],
+   "aabb_min_cm": [
+    -1.6,
+    0.0,
+    -0.7
+   ],
+   "forward_axis": "-Z",
+   "upright": true,
+   "completeness": "verified",
+   "grounded": true,
+   "normalized": true,
+   "size_warning": false,
+   "preview_verified": true,
+   "notes": "AABB matches target 3.2x1.2x1.4 exactly; shape heuristic clean (flat=false, sliver=false); stamp canonical=true forward=-Z upright grounded v=1. Back (-Z) capture: complete arched footbridge, span along X, semicircular arch opening visible, sandstone deck rising over the arch, white/grey railings with end posts, steps at both ends, upright. Left (-X) capture: bridge end with two railing posts, upright. World-aligned front (+Z) and top scene-mode captures were occluded by unrelated non-probe scene content at the probe line; isolated object-mode front (identity-rotation probe) showed the full bridge silhouette (arch, railings, end posts, stepped ends) but backlit black; isolated top still showed foreign overlay content in front of the dark bridge footprint, which spans X as expected. Bridge is front/back symmetric, so facing relies on the canonical stamp (not re-flipped). aabb_min derived from center offset + extents.",
+   "animation_available": false,
+   "finalization_receipt": {
+    "mesh_name": "ArchedBridge",
+    "source": "service_collected",
+    "status": "ok",
+    "path": "Assets/GeneratedMeshes/ArchedBridge.glb"
+   }
+  },
+  {
+   "name": "KokaidoHall",
+   "path": "Assets/GeneratedMeshes/KokaidoHall.glb",
+   "status": "ok",
+   "backend": "specs",
+   "aabb_cm": [
+    3.6,
+    3.4,
+    2.4
+   ],
+   "aabb_center_offset_cm": [
+    0.0,
+    1.7,
+    0.0
+   ],
+   "aabb_min_cm": [
+    -1.8,
+    0.0,
+    -1.2
+   ],
+   "forward_axis": "-Z",
+   "upright": true,
+   "completeness": "verified",
+   "grounded": true,
+   "normalized": true,
+   "size_warning": false,
+   "preview_verified": true,
+   "notes": "LS capture of probe __orient_probe_KokaidoHall. Back view (camera at -Z) shows the entrance facade: symmetrical terracotta brick, central square tower with pyramidal roof, cream trim, arched windows, entrance steps, so the front faces world -Z. Front view (+Z) shows the plainer rear with the tower behind. Left view shows the tower on the -Z side and arched side windows. Top view is a plan view with teal roof/skylight panels. Upright, whole building present, no fragment. Shape heuristic not flat and not a sliver. Canonical stamp present (canonical=true, forward -Z, grounded). AABB matches target 3.6x3.4x2.4. aabb_min derived from size and center offset. The back capture timed out once at 5s and succeeded on retry with a 15s timeout.",
+   "animation_available": false,
+   "finalization_receipt": {
+    "mesh_name": "KokaidoHall",
+    "source": "service_collected",
+    "status": "ok",
+    "path": "Assets/GeneratedMeshes/KokaidoHall.glb"
+   }
+  },
+  {
+   "name": "LibraryBuilding",
+   "path": "Assets/GeneratedMeshes/LibraryBuilding.glb",
+   "status": "ok",
+   "backend": "specs",
+   "aabb_cm": [
+    3.4,
+    2.0,
+    2.4
+   ],
+   "aabb_center_offset_cm": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "aabb_min_cm": [
+    -1.7,
+    0.0,
+    -1.2
+   ],
+   "forward_axis": "-Z",
+   "upright": true,
+   "completeness": "verified",
+   "grounded": true,
+   "normalized": true,
+   "size_warning": false,
+   "preview_verified": true,
+   "notes": "LS capture of probe (scene mode, world-aligned). Upright, +Y up. Whole subject present: two stacked beige concrete boxes, light-blue glass window bands, flat roof with green roof garden over about half the roof (top view). Main facade (long continuous glass band on the upper box over a recessed entrance/void in the lower box, i.e. the overhang side) is visible in the 'back' view, so it faces world -Z, matching the canonical stamp (forward_axis=-Z, canonical=true). +Z (rear) face has a large orange panel with some rainbow-colored texture artifacts at the base. A small glass/blue box sits on the roof center, visible in the front and left views. AABB matches target 3.4x2.0x2.4 exactly, min-Y=0. aabb_min_cm derived from the extent and the center offset.",
+   "animation_available": false,
+   "finalization_receipt": {
+    "mesh_name": "LibraryBuilding",
+    "source": "service_collected",
+    "status": "ok",
+    "path": "Assets/GeneratedMeshes/LibraryBuilding.glb"
+   }
+  },
+  {
+   "name": "StationAiTower",
+   "path": "Assets/GeneratedMeshes/StationAiTower.glb",
+   "status": "ok",
+   "backend": "specs",
+   "aabb_cm": [
+    2.6,
+    4.0,
+    2.0
+   ],
+   "aabb_center_offset_cm": [
+    0.0,
+    2.0,
+    0.0
+   ],
+   "aabb_min_cm": [
+    -1.3,
+    0.0,
+    -1.0
+   ],
+   "forward_axis": "-Z",
+   "upright": true,
+   "completeness": "verified",
+   "grounded": true,
+   "normalized": true,
+   "size_warning": false,
+   "preview_verified": true,
+   "notes": "Numerics match target exactly; shape heuristic clean; stamp canonical=true forward=-Z upright grounded. Probe runtime bounds match (y -240..-236, identity rot). Scene-mode world-aligned captures (front/back/left) were occluded by a different, larger object (wide brown building with a rainbow arch) sitting on the camera axis near the probe center, so the tower was never visible in color; top view timed out. Object-mode isolate captures (identity probe, so axes are world-aligned) rendered only black silhouettes: full tall slim tower, stepped cap, wider base plinth with shrubs, upright, complete. Front/back silhouettes are symmetric, so facing rests on the stamp, not on a visual check. Colors, the facade grid, and the requested NO-TEXT/LOGO check could NOT be verified visually. Parent should check for text/logos in an unoccluded colored view. PARENT FOLLOW-UP: unoccluded colour front/back captures (scene mode, distance 6, after the fan-out) show a white-grid tower over sky-blue glass with a stepped cap and shrubs at the base. No text or logos are visible.",
+   "animation_available": false,
+   "finalization_receipt": {
+    "mesh_name": "StationAiTower",
+    "source": "service_collected",
+    "status": "ok",
+    "path": "Assets/GeneratedMeshes/StationAiTower.glb"
+   }
+  },
+  {
+   "name": "StartFinishGate",
+   "path": "Assets/GeneratedMeshes/StartFinishGate.glb",
+   "status": "ok",
+   "backend": "specs",
+   "aabb_cm": [
+    3.4,
+    2.4,
+    0.4
+   ],
+   "aabb_center_offset_cm": [
+    0.0,
+    1.2,
+    0.0
+   ],
+   "aabb_min_cm": [
+    -1.7,
+    0.0,
+    -0.2
+   ],
+   "forward_axis": "-Z",
+   "upright": true,
+   "completeness": "verified",
+   "grounded": true,
+   "normalized": true,
+   "size_warning": false,
+   "preview_verified": true,
+   "notes": "AABB matches target exactly (3.4x2.4x0.4); shape flat=true is expected for this thin arch; stamp canonical=true forward=-Z upright grounded. Probe confirmed at (1920,-240,0) with identity rotation, bounds minY=-240 so grounded. Scene-mode front/top captures were swamped by other scene content at that spot (the scene-mode back capture failed with an encode error), so front/back/top were re-captured in object mode with the single probe id isolated. Because the probe has identity rotation, those views are still world-aligned. Isolated captures render as black silhouettes and show a complete gate: wide overhead beam, two upright posts with base feet, a low crossbar, and a clear open span when viewed along Z. Upright, +Y up. Scene-mode left view shows a thin white post with a red stripe, which is consistent with the description. Checker banner colours could not be judged because the isolated captures are unlit. The arch looks the same from the front and back, so the facing cannot be judged visually; rely on the parent's yaw=180 bake and stamp, and do not re-flip it.",
+   "animation_available": false,
+   "finalization_receipt": {
+    "mesh_name": "StartFinishGate",
+    "source": "service_collected",
+    "status": "ok",
+    "path": "Assets/GeneratedMeshes/StartFinishGate.glb"
+   }
+  },
+  {
+   "name": "Podium",
+   "path": "Assets/GeneratedMeshes/Podium.glb",
+   "status": "ok",
+   "backend": "specs",
+   "aabb_cm": [
+    9.0,
+    2.0,
+    3.2
+   ],
+   "aabb_center_offset_cm": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "aabb_min_cm": [
+    -4.5,
+    0.0,
+    -1.6
+   ],
+   "forward_axis": "-Z",
+   "upright": true,
+   "completeness": "verified",
+   "grounded": true,
+   "normalized": true,
+   "size_warning": false,
+   "preview_verified": true,
+   "notes": "Stamp canonical=true, forward -Z, upright, grounded; shape heuristic clean (not flat/sliver). Top capture shows one piece: three side-by-side blocks along X with white trim, gold centre (with medal disc emblem on top), pale silver block at +X, bronze/brown block at -X. Assuming top view has screen-right=+X, silver at +X is the viewer's left for a viewer at -Z facing +Z, and bronze is on their right, which matches the description. Left capture (-X) shows a low chunky slab with the taller gold centre rising behind, so it is upright with +Y up. Front/back captures are cluttered by other scene content in the same line of sight (building-like shape with cyan windows, rainbow arch), so I could not check facing from them; the -Z facing relies on the stamp plus the left/right layout in the top view. Tier heights look modest (overall height is 2 cm). aabb_min was worked out from the size and centre offset.",
+   "animation_available": false,
+   "finalization_receipt": {
+    "mesh_name": "Podium",
+    "source": "service_collected",
+    "status": "ok",
+    "path": "Assets/GeneratedMeshes/Podium.glb"
+   }
+  },
+  {
+   "name": "ItemBox",
+   "path": "Assets/GeneratedMeshes/ItemBox.glb",
+   "status": "ok",
+   "backend": "specs",
+   "aabb_cm": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "aabb_center_offset_cm": [
+    0.0,
+    0.5,
+    0.0
+   ],
+   "aabb_min_cm": [
+    -0.5,
+    0.0,
+    -0.5
+   ],
+   "forward_axis": "-Z",
+   "upright": true,
+   "completeness": "verified",
+   "grounded": true,
+   "normalized": true,
+   "size_warning": false,
+   "preview_verified": true,
+   "notes": "Probe __orient_probe_ItemBox confirmed at (2400,-240,0). Left (-X) and right (+X) captures are clean: a golden rounded cube with rainbow-striped bevelled edges and a big white question mark that is upright and reads correctly, so +Y is up. Front, back and top captures are blocked by other scene geometry inside the capture volume (a building and a domed pavilion, probably sibling probes or scene props). The rainbow bevel and gold face show through, but those faces cannot be judged cleanly. The cube is symmetric, so -Z forward holds by convention, and the stamp reads canonical=true, forward_axis=-Z, upright=true, grounded=true. The first top capture timed out and the retry worked. Shape heuristic passes (flat=false, sliver=false); AABB matches the 1 cm target.",
+   "animation_available": false,
+   "finalization_receipt": {
+    "mesh_name": "ItemBox",
+    "source": "service_collected",
+    "status": "ok",
+    "path": "Assets/GeneratedMeshes/ItemBox.glb"
+   }
+  }
+ ],
+ "rebind": {
+  "needed": false,
+  "rebound": [],
+  "scope_source": "fresh scene query after probe teardown",
+  "note": "No scene object references any of the 11 mesh assets (roots: ThemeManager, Camera Object, Lighting, InteractionKit, AiPreviewAgent Handler). The skeleton had not placed instances yet, so later placement will instantiate the final GLBs directly."
+ }
+}

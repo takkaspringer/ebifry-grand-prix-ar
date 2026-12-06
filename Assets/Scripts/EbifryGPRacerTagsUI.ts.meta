@@ -1,0 +1,47 @@
+- !<AssetImportMetadata/e87784f7-cb87-4943-b69c-6d98d46ce99d>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 82932cb2-9e80-4896-a5ea-96188323dd46
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 82932cb2-9e80-4896-a5ea-96188323dd46
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> b1eece52-e1ac-45a4-a6c1-e42ba6d81e08
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/b1eece52-e1ac-45a4-a6c1-e42ba6d81e08>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: a70b5888-39a4-4175-87ad-0481d2cb0bb1
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    racerTags: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - racerTags: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input SceneObject racerTags

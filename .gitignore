@@ -1,0 +1,33 @@
+# BEGIN Lens Studio managed Agents-Docs block
+.mcp.json
+.cursor/mcp.json
+.vscode/mcp.json
+.codex/config.toml
+.claude/settings.local.json
+ls-live-instance.json
+ls-live-instance.json.tmp
+# END Lens Studio managed Agents-Docs block
+
+# --- EBIFRY GRAND PRIX AR repo hygiene ---
+# Lens Studio generated / local state
+Cache/
+Workspaces/
+PluginsUserPreferences/
+Support/
+*.esproj.*.lock
+.virtual-scene*.json
+.icon_tmp/
+# Local agent / editor configs (may contain tokens or machine paths)
+.mcp.json
+.claude/
+.codex/
+.cursor/
+.vscode/
+agent/
+skills-lock.json
+# Large raw recordings (upload the MP4 to YouTube instead)
+devpost/media/*.mp4
+devpost/media/*.mov
+
+# Added by Lens Studio (LEAF plugin)
+leaf_plugin_settings.json

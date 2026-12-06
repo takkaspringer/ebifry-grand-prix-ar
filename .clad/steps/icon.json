@@ -1,0 +1,20 @@
+{
+  "step": "icon",
+  "status": "success",
+  "errors": [],
+  "deviations": [
+    "add -> add_circle: IconSelector resolved 'add' to an existing same-named asset in the UIKit Icons package cache, so it never wrote Assets/Icons/add.png (2 attempts). Use requireAsset(\"../Icons/add_circle.png\") for scale up.",
+    "refresh -> restart_alt: same name-collision problem as 'add' (2 attempts). Use requireAsset(\"../Icons/restart_alt.png\") for RESET.",
+    "The remove_circle icon is not in the icon database, so scale down keeps 'remove' (a bare minus sign, which does not match add_circle)."
+  ],
+  "retries": 2,
+  "imported": [
+    {"name": "play_arrow", "path": "Assets/Icons/play_arrow.png", "bytes": 10289},
+    {"name": "add_circle", "path": "Assets/Icons/add_circle.png", "bytes": 16220},
+    {"name": "remove", "path": "Assets/Icons/remove.png", "bytes": 7090},
+    {"name": "restart_alt", "path": "Assets/Icons/restart_alt.png", "bytes": 18518},
+    {"name": "replay", "path": "Assets/Icons/replay.png", "bytes": 17897},
+    {"name": "open_with", "path": "Assets/Icons/open_with.png", "bytes": 18236}
+  ],
+  "failed_icons": ["add", "refresh"]
+}

@@ -1,0 +1,47 @@
+- !<AssetImportMetadata/8967bef9-b3f2-4b9d-af85-db2f228f8b74>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> dd36fefb-7b41-4ad7-bf49-16b69afb7255
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> dd36fefb-7b41-4ad7-bf49-16b69afb7255
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 5129b62c-ec9e-4adc-baa7-a8393652c9eb
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/5129b62c-ec9e-4adc-baa7-a8393652c9eb>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 12c7f2f2-6c0e-464b-b5b5-f1f766fd19f3
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    standingsPanel: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - standingsPanel: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input SceneObject standingsPanel

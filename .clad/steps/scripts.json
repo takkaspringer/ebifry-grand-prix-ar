@@ -1,0 +1,90 @@
+{
+  "step": "scripts",
+  "status": "ok",
+  "errors": [],
+  "deviations": [
+    "Code-built geometry (table, base, road, kerbs, barriers, rings, trail, sparks, crumbs, confetti, traps) uses ONE vertex-colour material via MeshKit; Main.vertexColorMaterial must be wired to vertexBaseColorMaterial (UUID 70d03593-c7b4-410a-ae5c-75cb82ee32dc) from the ls-clad mesh-builder-scripting resources/SimpleVertexBaseColor.lspkg. Bootstrap must import that package. If it is not wired, Main logs an ERROR and the code geometry renders without a material.",
+    "TrackPath and MeshKit live in EbifryGPSceneContracts.ts (shared type surface); RaceSim re-exports TrackPath. The plan had TrackPath in RaceSim.",
+    "Skeleton props are adopted by name under DioramaRoot/Props with a runtime nudge-off-road safety net, so there are no duplicate instantiations. Podium (DioramaRoot/Podium) is hidden in RacerVisuals.build() and shown at finish. ItemBox_0..5 and Racer_P1..P4 are instantiated at runtime from requireAsset GLBs, not @input prefabs.",
+    "SFX and music use requireAsset inside EbifryGPAudioController, not 17 AudioTrackAsset @inputs, so no audio wiring is needed. useSpatialAudio defaults to false. The BackgroundMusic bed starts with play(-1) in onAwake.",
+    "VirtualTable root is not authored. Main creates a 'VirtualTable' scene root at runtime when virtualTableRoot is unwired, and CourseBuilder forces TableMesh to world top-centre (0,-15,-50).",
+    "RaceSim tuning by the file agent: driftCurvatureThreshold is 0.45 rad/cm, not 0.25, so drifting covers about 15% of the lap on hairpins and esses. Full corner slowdown is reached at |turnRate| 0.6. The estimated race length is about 80 s at timeScale 1 (computed, not yet measured at runtime). Main's default was changed to 0.45 to match.",
+    "Podium step heights (2.0, 1.5, 1.1 cm) and the slot x positions (silver at -18, bronze at -24 in diorama-local) are estimates from the 2.0 cm podium aabb.",
+    "verify warn (ui-owned, not fixed): EbifryGPBoardsUI.ts 424 lines and EbifryGPControlsUI.ts 438 lines are over 400 lines with no size reason in the header.",
+    "ui.json reconcile: every ui_api signature Main calls matches the ui payload. UI added LEAF hooks (triggerStart, triggerMarker, simulateMoveDrag and others) that Main does not need. mesh.json cross-check: all aabb_cm equal target_size_cm and are grounded, so no drift.",
+    "Not runtime-verified. The scripts are not attached until bootstrap-scripts runs."
+  ],
+  "retries": 0,
+  "recompile_status": "ok",
+  "lifecycle_gate": "passed",
+  "aabb_applied": true,
+  "animation_gated": [],
+  "fanout": {"files_total": 8, "files_delegated": 6, "spawn_messages": 1, "inline_files": ["Assets/Scripts/EbifryGPSceneContracts.ts", "Assets/Scripts/EbifryGPMain.ts"]},
+  "scripts": [
+    {"path": "Assets/Scripts/EbifryGPMain.ts", "role": "entry", "inputs": [
+      {"name": "debugColliders", "type": "boolean"},
+      {"name": "audio", "type": "EbifryGPAudioController"},
+      {"name": "diorama", "type": "EbifryGPDioramaController"},
+      {"name": "boardsUI", "type": "EbifryGPBoardsUI"},
+      {"name": "standingsUI", "type": "EbifryGPStandingsUI"},
+      {"name": "controlsUI", "type": "EbifryGPControlsUI"},
+      {"name": "racerTagsUI", "type": "EbifryGPRacerTagsUI"},
+      {"name": "dioramaRoot", "type": "SceneObject"},
+      {"name": "vertexColorMaterial", "type": "Material"},
+      {"name": "virtualTableRoot", "type": "SceneObject (optional)"},
+      {"name": "cameraObject", "type": "SceneObject (optional)"},
+      {"name": "laps", "type": "number"}, {"name": "countdownStepSec", "type": "number"}, {"name": "finishCutoffSec", "type": "number"},
+      {"name": "initialTimeScale", "type": "number"}, {"name": "racerScale", "type": "number"}, {"name": "racerLengthCm", "type": "number"},
+      {"name": "markerHeightCm", "type": "number"}, {"name": "infoCardHeightCm", "type": "number"},
+      {"name": "roadColor", "type": "vec4"}, {"name": "grassColor", "type": "vec4"}, {"name": "kerbRedColor", "type": "vec4"}, {"name": "kerbWhiteColor", "type": "vec4"},
+      {"name": "racerColor1", "type": "vec4"}, {"name": "racerColor2", "type": "vec4"}, {"name": "racerColor3", "type": "vec4"}, {"name": "racerColor4", "type": "vec4"},
+      {"name": "baseSpeedCmS", "type": "number"}, {"name": "topSpeedVariation", "type": "number"}, {"name": "cornerSlowdown", "type": "number"},
+      {"name": "driftCurvatureThreshold", "type": "number"}, {"name": "driftYawDeg", "type": "number"}, {"name": "formNoise", "type": "number"},
+      {"name": "rubberBand", "type": "number"}, {"name": "overtakeLateralSpeed", "type": "number"}, {"name": "laneMaxOffsetCm", "type": "number"},
+      {"name": "itemBoxRespawnSec", "type": "number"}, {"name": "weightBoost", "type": "number"}, {"name": "weightBarrier", "type": "number"},
+      {"name": "weightLemon", "type": "number"}, {"name": "weightTartar", "type": "number"}, {"name": "weightGiant", "type": "number"}, {"name": "weightFrozen", "type": "number"},
+      {"name": "boostMul", "type": "number"}, {"name": "boostSec", "type": "number"}, {"name": "barrierSec", "type": "number"},
+      {"name": "lemonRadiusCm", "type": "number"}, {"name": "lemonMul", "type": "number"}, {"name": "lemonSec", "type": "number"},
+      {"name": "trapLifeSec", "type": "number"}, {"name": "trapSpinSec", "type": "number"}, {"name": "giantScale", "type": "number"},
+      {"name": "giantSec", "type": "number"}, {"name": "bumpPushCm", "type": "number"}, {"name": "frozenMul", "type": "number"}, {"name": "frozenSec", "type": "number"},
+      {"name": "sparkCount", "type": "number"}, {"name": "trailLength", "type": "number"}, {"name": "ringGlow", "type": "number"}, {"name": "confettiCount", "type": "number"}
+    ]},
+    {"path": "Assets/Scripts/EbifryGPAudioController.ts", "role": "controller", "inputs": [
+      {"name": "musicVolume", "type": "number"}, {"name": "finalLapMusicVolume", "type": "number"}, {"name": "sfxVolume", "type": "number"},
+      {"name": "fanfareVolume", "type": "number"}, {"name": "useSpatialAudio", "type": "boolean"}, {"name": "sfxPoolSize", "type": "number"}
+    ]},
+    {"path": "Assets/Scripts/EbifryGPDioramaController.ts", "role": "controller", "inputs": [
+      {"name": "scaleSteps", "type": "number[]"}, {"name": "defaultStepIndex", "type": "number"}, {"name": "moveClampXCm", "type": "number"},
+      {"name": "moveClampZCm", "type": "number"}, {"name": "defaultPosition", "type": "vec3"}
+    ]},
+    {"path": "Assets/Scripts/EbifryGPSceneContracts.ts", "role": "module (shared types, TrackPath, MeshKit, asset refs)", "inputs": []},
+    {"path": "Assets/Scripts/EbifryGPRaceSim.ts", "role": "module (race simulation)", "inputs": []},
+    {"path": "Assets/Scripts/EbifryGPItems.ts", "role": "module (item system)", "inputs": []},
+    {"path": "Assets/Scripts/EbifryGPCourseBuilder.ts", "role": "module (code-built course geometry + prop adoption)", "inputs": []},
+    {"path": "Assets/Scripts/EbifryGPRacerVisuals.ts", "role": "module (racers + FX + podium)", "inputs": []}
+  ],
+  "wiring_manifest": {
+    "package_imports": [
+      {"package": "C:/Users/gan9g/.claude/plugins/cache/ls-extensions/ls-clad/1.1.0/skills/mesh-builder-scripting/resources/SimpleVertexBaseColor.lspkg", "asset": "vertexBaseColorMaterial", "uuid": "70d03593-c7b4-410a-ae5c-75cb82ee32dc"}
+    ],
+    "attach": [
+      {"object": "EbifryGP", "script": "Assets/Scripts/EbifryGPMain.ts", "note": "keep EbifryGP above DioramaRoot in hierarchy"},
+      {"object": "EbifryGP", "script": "Assets/Scripts/EbifryGPAudioController.ts"},
+      {"object": "DioramaRoot", "script": "Assets/Scripts/EbifryGPDioramaController.ts"}
+    ],
+    "audio_components": [],
+    "audio_note": "AudioController creates its own AudioComponents at runtime (MusicBed, FinalLapMusic, Fanfare, Sfx_0..3) from requireAsset wavs; bootstrap creates none.",
+    "wires": [
+      {"script": "EbifryGPMain", "input": "audio", "target": "EbifryGP ScriptComponent EbifryGPAudioController"},
+      {"script": "EbifryGPMain", "input": "diorama", "target": "DioramaRoot ScriptComponent EbifryGPDioramaController"},
+      {"script": "EbifryGPMain", "input": "boardsUI", "target": "EbifryGP/UI ScriptComponent #0 EbifryGPBoardsUI (1991a3ca-afba-4d0e-9a09-9a5a1da19b38)"},
+      {"script": "EbifryGPMain", "input": "standingsUI", "target": "EbifryGP/UI ScriptComponent #1 EbifryGPStandingsUI (2dbc22e1-a589-408b-a093-0d5d7d7382e9)"},
+      {"script": "EbifryGPMain", "input": "controlsUI", "target": "EbifryGP/UI ScriptComponent #2 EbifryGPControlsUI (6578461c-3f20-475d-8132-f579f435cf03)"},
+      {"script": "EbifryGPMain", "input": "racerTagsUI", "target": "EbifryGP/UI ScriptComponent #3 EbifryGPRacerTagsUI"},
+      {"script": "EbifryGPMain", "input": "dioramaRoot", "target": "SceneObject DioramaRoot"},
+      {"script": "EbifryGPMain", "input": "vertexColorMaterial", "target": "Material vertexBaseColorMaterial (70d03593-c7b4-410a-ae5c-75cb82ee32dc)"},
+      {"script": "EbifryGPMain", "input": "cameraObject", "target": "Camera SceneObject (optional; Main falls back to a scene search)"}
+    ],
+    "explicit_defaults": []
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "step": "bootstrap-scripts",
+  "status": "ok",
+  "errors": [],
+  "deviations": [
+    "Imported SimpleVertexBaseColor.lspkg via assetManager.importExternalFileAsync(..., ResultType.Packed) (InstallLensStudioPackage MCP tool not exposed); vertexBaseColorMaterial landed at the expected UUID 70d03593-c7b4-410a-ae5c-75cb82ee32dc.",
+    "Attach + SceneObject/asset refs (dioramaRoot, vertexColorMaterial, cameraObject) done in one VirtualScene apply; the 6 script-component refs (audio, diorama, boardsUI, standingsUI, controlsUI, racerTagsUI) wired via scene-graphql setProperty REFERENCE (plain-string UUID), all changed:true; all 9 read back non-null from a fresh .virtual-scene.json snapshot.",
+    "virtualTableRoot left unwired by design (scripts payload: Main builds VirtualTable at runtime).",
+    "__orient_probe_holder not present in the scene (nothing to delete); 0 occurrences in saved Scene.scene.",
+    "Hierarchy order preserved: EbifryGP (Main) sits above DioramaRoot at scene root.",
+    "Placement measured on edit-time proxy bounds (non-round, real): Props world x[-15.3,13.2] y[-15,-10.1] z[-64.5,-40.7]; Podium x[-25.5,-16.5] — 1.2 cm gap to Props (< 2 cm buffer) but Podium is hidden until finish, so not counted as an overlap. UI panels are runtime-built so have no edit-time bounds; judged from capture only.",
+    "Runtime log: only package-internal deprecation warnings (UIKit TextMeasurement.js 'capitilizationOverride'); all EBIFRY modules built, state=PreRace, course built road 71.6 cm.",
+    "No SyncKit in project -> synckit_hygiene null. No wire-time colliders created (none in manifest)."
+  ],
+  "retries": 0,
+  "applies_used": 1,
+  "wired_inputs": [
+    "EbifryGPMain.audio -> EbifryGP/EbifryGPAudioController (4c186efd-5b27-48d1-a838-95db115c74da)",
+    "EbifryGPMain.diorama -> DioramaRoot/EbifryGPDioramaController (12dfdfc9-f2b9-406a-95da-4955aa023408)",
+    "EbifryGPMain.boardsUI -> EbifryGP/UI EbifryGPBoardsUI (1991a3ca-afba-4d0e-9a09-9a5a1da19b38)",
+    "EbifryGPMain.standingsUI -> EbifryGP/UI EbifryGPStandingsUI (2dbc22e1-a589-408b-a093-0d5d7d7382e9)",
+    "EbifryGPMain.controlsUI -> EbifryGP/UI EbifryGPControlsUI (6578461c-3f20-475d-8132-f579f435cf03)",
+    "EbifryGPMain.racerTagsUI -> EbifryGP/UI EbifryGPRacerTagsUI (49220256-f5e0-41c1-9fdc-99d5dd4de81b)",
+    "EbifryGPMain.dioramaRoot -> DioramaRoot (d10b8ab3-499e-46b1-8073-fc80f929e2c1)",
+    "EbifryGPMain.vertexColorMaterial -> vertexBaseColorMaterial (70d03593-c7b4-410a-ae5c-75cb82ee32dc)",
+    "EbifryGPMain.cameraObject -> Camera Object (00000000-0000-0065-0000-000000000064)"
+  ],
+  "apply_errors": [],
+  "placement": {"overlaps": [], "containment_violations": [], "viewport_escapes": []},
+  "synckit_hygiene": null,
+  "project_saved": true,
+  "created_roots": [],
+  "screenshot_paths": ["C:/Users/gan9g/.claude/projects/E--game-mirai-undokai-Learn-AR-with-SPECS-Learn-AR-with-SPECS/83d8a580-6618-423f-8af5-ee13e2068776/tool-results/mcp-lens-studio-blob-1796522175707-e3cvrl.jpg"],
+  "runtime_log_status": "clean"
+}

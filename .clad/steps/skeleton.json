@@ -1,0 +1,35 @@
+{
+  "step": "skeleton",
+  "status": "ok",
+  "errors": [],
+  "deviations": [
+    "EbifryGP and DioramaRoot created as sibling scene roots (per plan.script_plan.scene_roots); EbifryGP at origin, DioramaRoot at world (0,-15,-50) is the move/scale parent. VirtualTable, DioramaBase, road, racers, item boxes, UI NOT created (code-built / other steps).",
+    "Empty contract group roots created under DioramaRoot: Track, Props, Racers, ItemBoxes, Traps, FX. Landmark wrappers live under DioramaRoot/Props (Props local 0 => local poses equal DioramaRoot-local). Podium is a direct DioramaRoot child.",
+    "ItemBox.glb not placed: ItemBox_0..5 positions come from ITEM_BOX_FRACTIONS along the track path at runtime (script-owned); ItemBoxes group left empty.",
+    "CONTRACT NOTE for scripts/bootstrap: plan ownership says EbifryGPCourseBuilder 'instantiates prop meshes at spatial_layout locals'. The props now exist as authored wrappers (DioramaRoot/Props/<Name>/<Name>Mesh); CourseBuilder should adopt these by name instead of instantiating duplicates.",
+    "Podium left enabled so the layout is visible; script hides it until finish.",
+    "plan.script_plan.scene_roots still says DioramaRoot world (0,-38,-58); used the shifted spatial_layout value (0,-15,-50) as instructed.",
+    "Mesh prefab refs passed as @id of the ObjectPrefab asset (GLB paths also host Material sub-assets). Each <Name>Mesh child carries the sole x100 import scale; wrappers are scale 1.",
+    "Pre-existing root '__orient_probe_holder' (not created by this step) left untouched.",
+    "Capture is unlit/dark (ortho isolate) but all silhouettes render; project NOT saved (per instruction)."
+  ],
+  "retries": 0,
+  "applies_used": 1,
+  "apply_errors": [],
+  "created_roots": ["EbifryGP", "DioramaRoot", "Track", "Props", "Racers", "ItemBoxes", "Traps", "FX"],
+  "instantiated": [
+    {"mesh": "Assets/GeneratedMeshes/StartFinishGate.glb", "object_name": "StartFinishGate/StartFinishGateMesh", "parent": "DioramaRoot/Props", "local_cm": [11.9, 1.5, 0.3], "rotation_deg": [0, 90, 0], "position_cm": [11.9, -13.5, -49.7], "count": 1},
+    {"mesh": "Assets/GeneratedMeshes/FountainTower.glb", "object_name": "FountainTower/FountainTowerMesh", "parent": "DioramaRoot/Props", "local_cm": [0.3, 1.5, 0.8], "position_cm": [0.3, -13.5, -49.2], "count": 1},
+    {"mesh": "Assets/GeneratedMeshes/SogakudoBandstand.glb", "object_name": "SogakudoBandstand/SogakudoBandstandMesh", "parent": "DioramaRoot/Props", "local_cm": [5.3, 1.5, 2.7], "position_cm": [5.3, -13.5, -47.3], "count": 1},
+    {"mesh": "Assets/GeneratedMeshes/RoseFlowerBed.glb", "object_name": "RoseFlowerBed_0..1/RoseFlowerBed_NMesh", "parent": "DioramaRoot/Props", "local_cm": [[0, 1.5, -4.7], [3.1, 1.5, -4.4]], "position_cm": [[0, -13.5, -54.7], [3.1, -13.5, -54.4]], "count": 2},
+    {"mesh": "Assets/GeneratedMeshes/ArchedBridge.glb", "object_name": "ArchedBridge/ArchedBridgeMesh", "parent": "DioramaRoot/Props", "local_cm": [-8.4, 1.5, -1.4], "position_cm": [-8.4, -13.5, -51.4], "count": 1},
+    {"mesh": "Assets/GeneratedMeshes/SakuraTree.glb", "object_name": "SakuraTree_0..3/SakuraTree_NMesh", "parent": "DioramaRoot/Props", "local_cm": [[-14.1, 1.5, 5.8], [-14.1, 1.5, 0.8], [-13.6, 1.5, 8.0], [-11.2, 1.5, 8.3]], "position_cm": [[-14.1, -13.5, -44.2], [-14.1, -13.5, -49.2], [-13.6, -13.5, -42.0], [-11.2, -13.5, -41.7]], "count": 4},
+    {"mesh": "Assets/GeneratedMeshes/KokaidoHall.glb", "object_name": "KokaidoHall/KokaidoHallMesh", "parent": "DioramaRoot/Props", "local_cm": [11.4, 1.5, 7.9], "position_cm": [11.4, -13.5, -42.1], "count": 1},
+    {"mesh": "Assets/GeneratedMeshes/LibraryBuilding.glb", "object_name": "LibraryBuilding/LibraryBuildingMesh", "parent": "DioramaRoot/Props", "local_cm": [-7.7, 1.5, 3.6], "position_cm": [-7.7, -13.5, -46.4], "count": 1},
+    {"mesh": "Assets/GeneratedMeshes/StationAiTower.glb", "object_name": "StationAiTower/StationAiTowerMesh", "parent": "DioramaRoot/Props", "local_cm": [-14.0, 0, -13.5], "position_cm": [-14.0, -15.0, -63.5], "count": 1},
+    {"mesh": "Assets/GeneratedMeshes/Podium.glb", "object_name": "Podium/PodiumMesh", "parent": "DioramaRoot", "local_cm": [-21, 0, 0], "position_cm": [-21, -15, -50], "count": 1}
+  ],
+  "visible_confirmed": true,
+  "runtime_verification": "QueryRuntimeSceneTool bounds of every <Name>Mesh match target_size_cm exactly with min.y on the planned surface (-13.5 base-top / -15 tabletop); worldScale 100 on mesh child only; CaptureRuntimeViewTool isolate capture shows all silhouettes.",
+  "project_saved": false
+}

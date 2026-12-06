@@ -1,0 +1,40 @@
+{
+  "step": "ui",
+  "status": "ok",
+  "errors": [],
+  "deviations": [
+    "Checked-in UIKitHelpers snapshot not copied: its header stamps LS 5.25, not 5.25.1.26112106. A project-local Assets/Scripts/UIKitHelpers.ts was written against the installed UIKit 4.0.0 / IK 4.0.0 declarations and compiles.",
+    "Panels use light translucent RoundedRectangle plates and UIKit Ghost Buttons on light plates instead of Frame. Frame is a movable dark-glass window, and these panels must stay fixed to the diorama on an additive display.",
+    "UI modules build their children at runtime under scene-authored roots (typed @input, @allowUndefined, fail closed). bootstrap must create the roots and wire the inputs listed in modules[].inputs.",
+    "Type-check passed (RecompileTypeScriptTool succeeded). Not yet verified at runtime or visually, because the modules are not attached until bootstrap. Text sizes (title 62, banner 150/84, rows 26-30, tags 20-24) are first guesses that still need a visual check, as do depth separation (applied by construction: Canvas plus a single +Z_LAYER 0.08 cm) and System3 Ghost hover visuals."
+  ],
+  "retries": 0,
+  "modules": [
+    {"path": "Assets/Scripts/EbifryGPBoardsUI.ts", "class_name": "EbifryGPBoardsUI",
+     "inputs": ["titlePanel: SceneObject", "lapTimeBoard: SceneObject", "countdownBanner: SceneObject", "finalLapBanner: SceneObject", "resultsPanel: SceneObject", "virtualTableLabel: SceneObject"],
+     "public_methods": ["showTitle(title: string, subtitle: string, instructions: string): void", "hideTitle(): void", "setLapTime(lap: number, totalLaps: number, timeText: string): void", "setLapTimeVisible(visible: boolean): void", "showCountdown(text: string): void", "hideCountdown(): void", "showFinalLap(): void", "hideFinalLap(): void", "showResults(winnerText: string, rows: { position: number; label: string; colorHex: string; timeText: string; estimated: boolean }[]): void", "hideResults(): void", "setTableLabel(text: string): void", "faceCamera(cameraWorldPos: vec3): void"],
+     "events": [],
+     "notes": "Each root gets a child 'Host' that is toggled for show/hide. Every Host starts hidden except VirtualTableLabel. setLapTime does not change visibility. faceCamera yaw-billboards the Countdown, FinalLap and Results roots."},
+    {"path": "Assets/Scripts/EbifryGPStandingsUI.ts", "class_name": "EbifryGPStandingsUI",
+     "inputs": ["standingsPanel: SceneObject"],
+     "public_methods": ["setRows(rows: { racerIndex: number; position: number; label: string; colorName: string; colorHex: string; lap: number; totalLaps: number }[]): void", "flashRow(racerIndex: number): void", "setSelected(racerIndex: number): void", "setVisible(visible: boolean): void"],
+     "events": ["onRowSelected: PublicApi<{ racerIndex: number }>"],
+     "notes": "Row text is '{position}  {label}  {COLORNAME}  LAP {lap}/{totalLaps}', so pass label as 'P1'. Row k shows position k+1."},
+    {"path": "Assets/Scripts/EbifryGPControlsUI.ts", "class_name": "EbifryGPControlsUI",
+     "inputs": ["preRaceControls: SceneObject", "postRaceControls: SceneObject", "moveHandle: SceneObject"],
+     "public_methods": ["setMode(mode: 'PreRace' | 'Countdown' | 'Racing' | 'Finished'): void", "setScaleLabel(text: string): void", "setScaleButtonsEnabled(canScaleDown: boolean, canScaleUp: boolean): void", "setMoveEnabled(enabled: boolean): void", "triggerStart(): void", "triggerScaleDown(): void", "triggerScaleUp(): void", "triggerReset(): void", "triggerRetry(): void", "simulateMoveDrag(worldPoints: vec3[]): void"],
+     "events": ["onStart: PublicApi<void>", "onScaleDown: PublicApi<void>", "onScaleUp: PublicApi<void>", "onReset: PublicApi<void>", "onRetry: PublicApi<void>", "onMoveDragStart: PublicApi<{ worldPoint: vec3 }>", "onMoveDrag: PublicApi<{ worldPoint: vec3 }>", "onMoveDragEnd: PublicApi<void>"],
+     "notes": "worldPoint is the interactor ray intersected with the horizontal plane at the handle's world y (captured at drag start). Fallbacks: planecastPoint, then targetHitPosition. setMode does not change whether move is enabled. setMoveEnabled(false) during a drag ends the drag. The trigger*/simulateMoveDrag methods are added LEAF hooks."},
+    {"path": "Assets/Scripts/EbifryGPRacerTagsUI.ts", "class_name": "EbifryGPRacerTagsUI",
+     "inputs": ["racerTags: SceneObject"],
+     "public_methods": ["configureRacers(racers: { label: string; colorHex: string }[]): void", "setMarkerWorldPosition(racerIndex: number, worldPos: vec3): void", "setMarkerSelected(racerIndex: number, selected: boolean): void", "setMarkersVisible(visible: boolean): void", "showInfoCard(info: { label: string; rank: number; speedKmh: number; itemText: string }, worldPos: vec3): void", "hideInfoCard(): void", "showItemPopup(racerIndex: number, text: string, colorHex: string, durationSec: number): void", "hideAllPopups(): void", "faceCamera(cameraWorldPos: vec3): void", "triggerMarker(racerIndex: number): void"],
+     "events": ["onMarkerSelected: PublicApi<{ racerIndex: number }>"],
+     "notes": "Markers are 0.9x0.6 cm with a 2.0x1.6x1.0 collider. Each marker stays hidden until its first setMarkerWorldPosition call. Popups follow their marker and auto-hide. triggerMarker is an added LEAF hook."}
+  ],
+  "ui_packages": {
+    "UIKit": {"installed_version": "4.0.0", "contract": "references/uikit-4.0.md", "imports_verified": true},
+    "InteractionKit": {"installed_version": "4.0.0"}
+  },
+  "icons_used": ["Assets/Icons/play_arrow.png", "Assets/Icons/remove.png", "Assets/Icons/add_circle.png", "Assets/Icons/restart_alt.png", "Assets/Icons/replay.png", "Assets/Icons/open_with.png"],
+  "text_only_fallbacks": []
+}

@@ -1,0 +1,230 @@
+- !<AssetImportMetadata/a8541e2d-f2af-4155-abdc-c975ce8562f8>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> c9c484b6-46bd-487f-87cb-626f1ba26f8c
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> c9c484b6-46bd-487f-87cb-626f1ba26f8c
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> cdaadd53-bf94-49b1-9eec-dfa532d7e758
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/cdaadd53-bf94-49b1-9eec-dfa532d7e758>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 6fdbb23d-36cd-49bd-8c20-6f8c876cb35a
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    audio: false
+    barrierSec: false
+    baseSpeedCmS: false
+    boardsUI: false
+    boostMul: false
+    boostSec: false
+    bumpPushCm: false
+    cameraObject: false
+    confettiCount: false
+    controlsUI: false
+    cornerSlowdown: false
+    countdownStepSec: false
+    debugColliders: false
+    diorama: false
+    dioramaRoot: false
+    driftCurvatureThreshold: false
+    driftYawDeg: false
+    finishCutoffSec: false
+    formNoise: false
+    frozenMul: false
+    frozenSec: false
+    giantScale: false
+    giantSec: false
+    grassColor: false
+    infoCardHeightCm: false
+    initialTimeScale: false
+    itemBoxRespawnSec: false
+    kerbRedColor: false
+    kerbWhiteColor: false
+    laneMaxOffsetCm: false
+    laps: false
+    lemonMul: false
+    lemonRadiusCm: false
+    lemonSec: false
+    markerHeightCm: false
+    overtakeLateralSpeed: false
+    racerColor1: false
+    racerColor2: false
+    racerColor3: false
+    racerColor4: false
+    racerLengthCm: false
+    racerScale: false
+    racerTagsUI: false
+    ringGlow: false
+    roadColor: false
+    rubberBand: false
+    sparkCount: false
+    standingsUI: false
+    topSpeedVariation: false
+    trailLength: false
+    trapLifeSec: false
+    trapSpinSec: false
+    vertexColorMaterial: false
+    virtualTableRoot: false
+    weightBarrier: false
+    weightBoost: false
+    weightFrozen: false
+    weightGiant: false
+    weightLemon: false
+    weightTartar: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - debugColliders: false
+      audio: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      diorama: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      boardsUI: !<MappingBased.AssignableType_3> 00000000-0000-0000-0000-000000000000
+      standingsUI: !<MappingBased.AssignableType_4> 00000000-0000-0000-0000-000000000000
+      controlsUI: !<MappingBased.AssignableType_5> 00000000-0000-0000-0000-000000000000
+      racerTagsUI: !<MappingBased.AssignableType_6> 00000000-0000-0000-0000-000000000000
+      dioramaRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      vertexColorMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      virtualTableRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      cameraObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      laps: !<float> 3.000000
+      countdownStepSec: !<float> 1.000000
+      finishCutoffSec: !<float> 15.000000
+      initialTimeScale: !<float> 1.000000
+      racerScale: 0.022000
+      racerLengthCm: 2.600000
+      markerHeightCm: 1.300000
+      infoCardHeightCm: 4.400000
+      roadColor: !<Vec4> {x: 0.860000, y: 0.830000, z: 0.760000, w: 1.000000}
+      grassColor: !<Vec4> {x: 0.550000, y: 0.820000, z: 0.420000, w: 1.000000}
+      kerbRedColor: !<Vec4> {x: 0.930000, y: 0.300000, z: 0.270000, w: 1.000000}
+      kerbWhiteColor: !<Vec4> {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+      racerColor1: !<Vec4> {x: 0.910000, y: 0.196000, z: 0.184000, w: 1.000000}
+      racerColor2: !<Vec4> {x: 0.184000, y: 0.435000, z: 0.910000, w: 1.000000}
+      racerColor3: !<Vec4> {x: 0.949000, y: 0.788000, z: 0.098000, w: 1.000000}
+      racerColor4: !<Vec4> {x: 0.184000, y: 0.749000, z: 0.290000, w: 1.000000}
+      baseSpeedCmS: !<float> 3.000000
+      topSpeedVariation: 0.060000
+      cornerSlowdown: 0.350000
+      driftCurvatureThreshold: 0.450000
+      driftYawDeg: !<float> 15.000000
+      formNoise: 0.040000
+      rubberBand: 0.050000
+      overtakeLateralSpeed: 1.200000
+      laneMaxOffsetCm: 0.800000
+      itemBoxRespawnSec: !<float> 3.000000
+      weightBoost: !<float> 14.000000
+      weightBarrier: !<float> 9.000000
+      weightLemon: !<float> 9.000000
+      weightTartar: !<float> 8.000000
+      weightGiant: !<float> 7.000000
+      weightFrozen: !<float> 7.000000
+      boostMul: 1.450000
+      boostSec: 1.600000
+      barrierSec: !<float> 8.000000
+      lemonRadiusCm: !<float> 6.000000
+      lemonMul: 0.600000
+      lemonSec: !<float> 2.000000
+      trapLifeSec: !<float> 10.000000
+      trapSpinSec: 0.900000
+      giantScale: !<float> 2.000000
+      giantSec: !<float> 6.000000
+      bumpPushCm: 2.500000
+      frozenMul: 0.600000
+      frozenSec: 1.800000
+      sparkCount: !<float> 12.000000
+      trailLength: !<float> 40.000000
+      ringGlow: 0.300000
+      confettiCount: !<float> 60.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input bool debugColliders
+    - // @input AssignableType_1 audio
+    - // @input AssignableType_2 diorama
+    - // @input AssignableType_3 boardsUI
+    - // @input AssignableType_4 standingsUI
+    - // @input AssignableType_5 controlsUI
+    - // @input AssignableType_6 racerTagsUI
+    - // @input SceneObject dioramaRoot
+    - '// @input Asset.Material vertexColorMaterial {"hint":"SimpleVertexBaseColor vertexBaseColorMaterial — used by every code-built mesh"}'
+    - // @input SceneObject virtualTableRoot
+    - // @input SceneObject cameraObject
+    - // @input float laps = 3
+    - // @input float countdownStepSec = 1
+    - // @input float finishCutoffSec = 15
+    - // @input float initialTimeScale = 1
+    - // @input float racerScale = 0.022
+    - // @input float racerLengthCm = 2.6
+    - // @input float markerHeightCm = 1.3
+    - // @input float infoCardHeightCm = 4.4
+    - '// @input vec4 roadColor = {0.86,0.83,0.76,1} {"widget":"color"}'
+    - '// @input vec4 grassColor = {0.55,0.82,0.42,1} {"widget":"color"}'
+    - '// @input vec4 kerbRedColor = {0.93,0.3,0.27,1} {"widget":"color"}'
+    - '// @input vec4 kerbWhiteColor = {1,1,1,1} {"widget":"color"}'
+    - '// @input vec4 racerColor1 = {0.91,0.196,0.184,1} {"widget":"color"}'
+    - '// @input vec4 racerColor2 = {0.184,0.435,0.91,1} {"widget":"color"}'
+    - '// @input vec4 racerColor3 = {0.949,0.788,0.098,1} {"widget":"color"}'
+    - '// @input vec4 racerColor4 = {0.184,0.749,0.29,1} {"widget":"color"}'
+    - '// @ui {"widget":"group_start", "label":"Race Balance"}'
+    - // @input float baseSpeedCmS = 3
+    - // @input float topSpeedVariation = 0.06
+    - // @input float cornerSlowdown = 0.35
+    - // @input float driftCurvatureThreshold = 0.45
+    - // @input float driftYawDeg = 15
+    - // @input float formNoise = 0.04
+    - // @input float rubberBand = 0.05
+    - // @input float overtakeLateralSpeed = 1.2
+    - // @input float laneMaxOffsetCm = 0.8
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"group_start", "label":"Items"}'
+    - // @input float itemBoxRespawnSec = 3
+    - // @input float weightBoost = 14
+    - // @input float weightBarrier = 9
+    - // @input float weightLemon = 9
+    - // @input float weightTartar = 8
+    - // @input float weightGiant = 7
+    - // @input float weightFrozen = 7
+    - // @input float boostMul = 1.45
+    - // @input float boostSec = 1.6
+    - // @input float barrierSec = 8
+    - // @input float lemonRadiusCm = 6
+    - // @input float lemonMul = 0.6
+    - // @input float lemonSec = 2
+    - // @input float trapLifeSec = 10
+    - // @input float trapSpinSec = 0.9
+    - // @input float giantScale = 2
+    - // @input float giantSec = 6
+    - // @input float bumpPushCm = 2.5
+    - // @input float frozenMul = 0.6
+    - // @input float frozenSec = 1.8
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"group_start", "label":"Visual FX"}'
+    - // @input float sparkCount = 12
+    - // @input float trailLength = 40
+    - // @input float ringGlow = 0.3
+    - // @input float confettiCount = 60
+    - '// @ui {"widget":"group_end"}'

@@ -1,0 +1,26 @@
+{
+  "step": "bootstrap-ui",
+  "status": "ok",
+  "errors": [],
+  "deviations": [
+    "ThemeManager already existed as the first scene root (_theme=System3, UIKit.lspkg/Scripts/Themes/ThemeManager.ts). It was reused and verified, not re-created.",
+    "All 4 UI ScriptComponents are on a single object, EbifryGP/UI: #0 BoardsUI, #1 StandingsUI, #2 ControlsUI, #3 RacerTagsUI.",
+    "The orchestrator asked for the 11 UI SceneObject inputs to be wired. They were set in the same single create apply because the UI scripts were already compiled. The .virtual-scene.json snapshot shows every input bound to the correct UUID. bootstrap-scripts does not need to re-wire them.",
+    "The pre-apply RecompileTypeScriptTool failed on a file that is not a UI module: EbifryGPItems.ts(10,25) cannot find './EbifryGPRaceSim'. The concurrent scripts step had not written it yet. The UI inputs still registered and bound.",
+    "No material assets were created. No UI module or UIKitHelpers.ts uses Component.Image or ImageMaterial.mat. The only requireAsset calls are Assets/Icons/*.png, and all 6 exist.",
+    "Diorama UI roots are DioramaRoot children at local = world - (0,-15,-50). PreRaceControls and PostRaceControls are at rotation [-40,0,0]. VirtualTableLabel is under EbifryGP at (0,-16.5,-27.4).",
+    "The project was saved with model.project.save(), as this step's own system prompt requires, even though the spawn payload said not to save. project_saved is still owned by bootstrap-scripts."
+  ],
+  "retries": 0,
+  "applies_used": 1,
+  "created_roots": ["ThemeManager", "UI", "TitlePanel", "LapTimeBoard", "StandingsPanel", "PreRaceControls", "PostRaceControls", "MoveHandle", "CountdownBanner", "FinalLapBanner", "ResultsPanel", "RacerTags", "VirtualTableLabel"],
+  "apply_errors": [],
+  "ui_components_attached": [
+    {"object": "EbifryGP/UI", "index": 0, "script": "Assets/Scripts/EbifryGPBoardsUI.ts", "component_id": "1991a3ca-afba-4d0e-9a09-9a5a1da19b38", "wired": ["titlePanel", "lapTimeBoard", "countdownBanner", "finalLapBanner", "resultsPanel", "virtualTableLabel"]},
+    {"object": "EbifryGP/UI", "index": 1, "script": "Assets/Scripts/EbifryGPStandingsUI.ts", "component_id": "2dbc22e1-a589-408b-a093-0d5d7d7382e9", "wired": ["standingsPanel"]},
+    {"object": "EbifryGP/UI", "index": 2, "script": "Assets/Scripts/EbifryGPControlsUI.ts", "component_id": "6578461c-3f20-475d-8132-f579f435cf03", "wired": ["preRaceControls", "postRaceControls", "moveHandle"]},
+    {"object": "EbifryGP/UI", "index": 3, "script": "Assets/Scripts/EbifryGPRacerTagsUI.ts", "component_id": "49220256-f5e0-41c1-9fdc-99d5dd4de81b", "wired": ["racerTags"]}
+  ],
+  "created_assets": [],
+  "screenshot_paths": []
+}

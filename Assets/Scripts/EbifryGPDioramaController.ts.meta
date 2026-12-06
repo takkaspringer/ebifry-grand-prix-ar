@@ -1,0 +1,63 @@
+- !<AssetImportMetadata/c5a270df-a9a8-406d-a691-87ce5f4719f0>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> f2b00ff2-5c96-4a88-adbe-2e2b83608e01
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> f2b00ff2-5c96-4a88-adbe-2e2b83608e01
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> ebdc53a5-310e-4858-91e3-e607b2e877fa
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/ebdc53a5-310e-4858-91e3-e607b2e877fa>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 48efde1c-9863-49cc-b3ad-bc60a88526c8
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    defaultPosition: false
+    defaultStepIndex: false
+    moveClampXCm: false
+    moveClampZCm: false
+    scaleSteps: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - scaleSteps: !<float[]>
+        - 0.750000
+        - 1.000000
+        - 1.250000
+        - 1.500000
+      defaultStepIndex: !<float> 1.000000
+      moveClampXCm: !<float> 15.000000
+      moveClampZCm: !<float> 10.000000
+      defaultPosition: !<Vec3> {x: 0.000000, y: -15.000000, z: -50.000000}
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - "// @input float[] scaleSteps = {0.75,1,1.25,1.5}"
+    - // @input float defaultStepIndex = 1
+    - // @input float moveClampXCm = 15
+    - // @input float moveClampZCm = 10
+    - "// @input vec3 defaultPosition = {0,-15,-50}"

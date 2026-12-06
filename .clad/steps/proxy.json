@@ -1,0 +1,199 @@
+{
+ "step": "proxy",
+ "status": "ok",
+ "errors": [],
+ "deviations": [
+  "FountainTower and SogakudoBandstand already had real mesh GLBs; proxy skipped them (no-clobber guard)"
+ ],
+ "retries": 1,
+ "proxies": [
+  {
+   "name": "FountainTower",
+   "path": "Assets/GeneratedMeshes/FountainTower.glb",
+   "status": "ok",
+   "primitive": null,
+   "target_size_cm": [
+    2.6,
+    3.2,
+    2.6
+   ],
+   "replaced_by_step": "mesh",
+   "note": "skipped: real mesh GLB already at path (not clobbered)"
+  },
+  {
+   "name": "SogakudoBandstand",
+   "path": "Assets/GeneratedMeshes/SogakudoBandstand.glb",
+   "status": "ok",
+   "primitive": null,
+   "target_size_cm": [
+    2.4,
+    2.4,
+    2.4
+   ],
+   "replaced_by_step": "mesh",
+   "note": "skipped: real mesh GLB already at path (not clobbered)"
+  },
+  {
+   "name": "SakuraTree",
+   "path": "Assets/GeneratedMeshes/SakuraTree.glb",
+   "status": "ok",
+   "primitive": "sphere",
+   "target_size_cm": [
+    2.0,
+    2.2,
+    2.0
+   ],
+   "replaced_by_step": "mesh",
+   "aabb_cm": [
+    2.0,
+    2.2,
+    2.0
+   ],
+   "grounded": true
+  },
+  {
+   "name": "RoseFlowerBed",
+   "path": "Assets/GeneratedMeshes/RoseFlowerBed.glb",
+   "status": "ok",
+   "primitive": "box",
+   "target_size_cm": [
+    2.4,
+    0.8,
+    1.6
+   ],
+   "replaced_by_step": "mesh",
+   "aabb_cm": [
+    2.4,
+    0.8,
+    1.6
+   ],
+   "grounded": true
+  },
+  {
+   "name": "ArchedBridge",
+   "path": "Assets/GeneratedMeshes/ArchedBridge.glb",
+   "status": "ok",
+   "primitive": "box",
+   "target_size_cm": [
+    3.2,
+    1.2,
+    1.4
+   ],
+   "replaced_by_step": "mesh",
+   "aabb_cm": [
+    3.2,
+    1.2,
+    1.4
+   ],
+   "grounded": true
+  },
+  {
+   "name": "KokaidoHall",
+   "path": "Assets/GeneratedMeshes/KokaidoHall.glb",
+   "status": "ok",
+   "primitive": "box",
+   "target_size_cm": [
+    3.6,
+    3.4,
+    2.4
+   ],
+   "replaced_by_step": "mesh",
+   "aabb_cm": [
+    3.6,
+    3.4,
+    2.4
+   ],
+   "grounded": true
+  },
+  {
+   "name": "LibraryBuilding",
+   "path": "Assets/GeneratedMeshes/LibraryBuilding.glb",
+   "status": "ok",
+   "primitive": "box",
+   "target_size_cm": [
+    3.4,
+    2.0,
+    2.4
+   ],
+   "replaced_by_step": "mesh",
+   "aabb_cm": [
+    3.4,
+    2.0,
+    2.4
+   ],
+   "grounded": true
+  },
+  {
+   "name": "StationAiTower",
+   "path": "Assets/GeneratedMeshes/StationAiTower.glb",
+   "status": "ok",
+   "primitive": "box",
+   "target_size_cm": [
+    2.6,
+    4.0,
+    2.0
+   ],
+   "replaced_by_step": "mesh",
+   "aabb_cm": [
+    2.6,
+    4.0,
+    2.0
+   ],
+   "grounded": true
+  },
+  {
+   "name": "StartFinishGate",
+   "path": "Assets/GeneratedMeshes/StartFinishGate.glb",
+   "status": "ok",
+   "primitive": "box",
+   "target_size_cm": [
+    3.4,
+    2.4,
+    0.4
+   ],
+   "replaced_by_step": "mesh",
+   "aabb_cm": [
+    3.4,
+    2.4,
+    0.4
+   ],
+   "grounded": true
+  },
+  {
+   "name": "Podium",
+   "path": "Assets/GeneratedMeshes/Podium.glb",
+   "status": "ok",
+   "primitive": "box",
+   "target_size_cm": [
+    9.0,
+    2.0,
+    3.2
+   ],
+   "replaced_by_step": "mesh",
+   "aabb_cm": [
+    9.0,
+    2.0,
+    3.2
+   ],
+   "grounded": true
+  },
+  {
+   "name": "ItemBox",
+   "path": "Assets/GeneratedMeshes/ItemBox.glb",
+   "status": "ok",
+   "primitive": "box",
+   "target_size_cm": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "replaced_by_step": "mesh",
+   "aabb_cm": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "grounded": true
+  }
+ ]
+}

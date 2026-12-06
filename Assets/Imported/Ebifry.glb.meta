@@ -1,0 +1,158 @@
+- !<AssetImportMetadata/361e7033-b5b2-4ff9-a47f-0dbb25704ab3>
+  ImportedAssetIds:
+    .hidden/M_Panko: !<reference> 1a4482ee-5af0-420d-bf9c-bd7a5e1c6e4f
+    26ba073d67b9d0dd: !<reference> d8eb086d-d4f2-4a4a-b001-7daa4d11f078
+    4a08efe968c818e9: !<reference> a57959e9-30ef-4286-bbe2-dfdb018f70ad
+    88ab437fd121cc69: !<reference> c4cd3446-eead-47d4-ad48-2f6ee299ce7d
+    8c2c6f3cf8d060fd: !<reference> 8e99454f-5af6-4162-9343-66f5d0321f49
+    Materials/M_Panko: !<reference> fdb55c88-625c-40b8-b84c-32f964a68c9e
+    Materials/M_Panko|M_Panko|GraphPassInfo: !<reference> 09e07982-8090-4e93-b19e-0d5678733215
+    Materials/M_Tail: !<reference> e9004d24-44f7-45ac-8fb1-a2722f68b73b
+    Materials/M_Tail|M_Tail|GraphPassInfo: !<reference> 24bf8261-d0ee-429c-bca0-5b4f7f85279e
+    Meshes/Ebifry: !<reference> 716c2faa-8079-4aef-a616-364675ab65ab
+    Meshes/Ebifry1: !<reference> a0046092-1590-405e-a536-dc647c23033e
+    Scene: !<reference> a394132e-7a56-45f6-9ed7-b0d8a431ffa1
+    Textures/texture: !<reference> 173389ff-2fdd-44cd-93f9-92adf9f61016
+    c8913553eb789457: !<reference> 0214f0eb-0e08-46c3-a188-b36e2f94b36c
+    e4d37dd63e3189ee: !<reference> bc310b89-ccf8-4a1a-8fcc-fa6988887c95
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> a394132e-7a56-45f6-9ed7-b0d8a431ffa1
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 8bdd47c9-b59c-43d9-81a1-4745e0675d82
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+      Performance Compression: !<PerformanceCompressionSettings>
+        Level: Medium
+        Mipmap: false
+    ExtensionMappings:
+      mesh: None Compression
+      png: Performance Compression
+    Overrides:
+      {}
+- !<RenderMeshVisual/0214f0eb-0e08-46c3-5e77-4c91d06b4c93>
+  PrefabRemaps:
+    []
+  Name: Ebifry
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> e9004d24-44f7-45ac-8fb1-a2722f68b73b
+  Mesh: !<reference> a0046092-1590-405e-a536-dc647c23033e
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ObjectPrefabAssetData/8bdd47c9-b59c-43d9-81a1-4745e0675d82>
+  Prototype: !<ObjectOwner/3a24b210-e0e1-4cda-ab12-593f98d8969d>
+    PackagePath: ""
+    objects:
+      - !<own> d8eb086d-d4f2-4a4a-4ffe-8255b2ee0f87
+- !<SceneObject/8e99454f-5af6-4162-6cbc-990a2fcde0b6>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> a57959e9-30ef-4286-441d-2024fe708f52
+  Components:
+    []
+- !<SceneObject/a57959e9-30ef-4286-441d-2024fe708f52>
+  PrefabRemaps:
+    []
+  Name: "Ebifry (+Z nose, -Z tail)"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> bc310b89-ccf8-4a1a-7033-05967777836a
+    - !<own> 0214f0eb-0e08-46c3-5e77-4c91d06b4c93
+- !<RenderMeshVisual/bc310b89-ccf8-4a1a-7033-05967777836a>
+  PrefabRemaps:
+    []
+  Name: Ebifry
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> fdb55c88-625c-40b8-b84c-32f964a68c9e
+  Mesh: !<reference> 716c2faa-8079-4aef-a616-364675ab65ab
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/c4cd3446-eead-47d4-52b7-d0911d663182>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 8e99454f-5af6-4162-6cbc-990a2fcde0b6
+  Components:
+    []
+- !<SceneObject/d8eb086d-d4f2-4a4a-4ffe-8255b2ee0f87>
+  PrefabRemaps:
+    []
+  Name: Ebifry
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> c4cd3446-eead-47d4-52b7-d0911d663182
+  Components:
+    []

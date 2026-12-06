@@ -1,0 +1,97 @@
+{
+  "step": "sfx",
+  "status": "ok",
+  "errors": [],
+  "deviations": [
+    "Peak ceiling set to -1.0 dBFS (0.89) for non-harsh playback",
+    "Bell/preset tails trimmed with fades to hit the described durations exactly"
+  ],
+  "retries": 0,
+  "rendered": [
+    {
+      "name": "CountdownBeep",
+      "path": "Assets/GeneratedSFX/CountdownBeep.wav",
+      "duration_s": 0.15,
+      "peak_db": -1.01
+    },
+    {
+      "name": "GoHorn",
+      "path": "Assets/GeneratedSFX/GoHorn.wav",
+      "duration_s": 0.5,
+      "peak_db": -1.01
+    },
+    {
+      "name": "ItemPickup",
+      "path": "Assets/GeneratedSFX/ItemPickup.wav",
+      "duration_s": 0.3,
+      "peak_db": -1.01
+    },
+    {
+      "name": "BoostWhoosh",
+      "path": "Assets/GeneratedSFX/BoostWhoosh.wav",
+      "duration_s": 0.6,
+      "peak_db": -1.01
+    },
+    {
+      "name": "BarrierShimmer",
+      "path": "Assets/GeneratedSFX/BarrierShimmer.wav",
+      "duration_s": 0.6,
+      "peak_db": -1.01
+    },
+    {
+      "name": "LemonZap",
+      "path": "Assets/GeneratedSFX/LemonZap.wav",
+      "duration_s": 0.4,
+      "peak_db": -1.01
+    },
+    {
+      "name": "TartarSplat",
+      "path": "Assets/GeneratedSFX/TartarSplat.wav",
+      "duration_s": 0.3,
+      "peak_db": -1.01
+    },
+    {
+      "name": "GiantBoing",
+      "path": "Assets/GeneratedSFX/GiantBoing.wav",
+      "duration_s": 0.6,
+      "peak_db": -1.01
+    },
+    {
+      "name": "FreezeCrackle",
+      "path": "Assets/GeneratedSFX/FreezeCrackle.wav",
+      "duration_s": 0.5,
+      "peak_db": -1.01
+    },
+    {
+      "name": "OvertakeBlip",
+      "path": "Assets/GeneratedSFX/OvertakeBlip.wav",
+      "duration_s": 0.15,
+      "peak_db": -1.01
+    },
+    {
+      "name": "LeadChangeChime",
+      "path": "Assets/GeneratedSFX/LeadChangeChime.wav",
+      "duration_s": 0.5,
+      "peak_db": -1.01
+    },
+    {
+      "name": "FinalLapSting",
+      "path": "Assets/GeneratedSFX/FinalLapSting.wav",
+      "duration_s": 1.2,
+      "peak_db": -1.01
+    },
+    {
+      "name": "FinishWhistle",
+      "path": "Assets/GeneratedSFX/FinishWhistle.wav",
+      "duration_s": 0.8,
+      "peak_db": -1.01
+    },
+    {
+      "name": "UiClick",
+      "path": "Assets/GeneratedSFX/UiClick.wav",
+      "duration_s": 0.05,
+      "peak_db": -1.01
+    }
+  ],
+  "failed": []
+}
