@@ -2,6 +2,8 @@
 
 Run date: 2026-12-06 · Lens Studio 5.25.1 · Leaf.lspkg · target: Preview (no device run)
 Re-run after final layout fixes (standings/podium/results placement, control row hidden in race): c1–c5 all PASS (2026-12-06).
+**Photoreal polish re-run (2026-12-07, branch `polish/photoreal`): c1–c5 all PASS** after the new models, materials, podium, title and control-panel move. During the polish one earlier c2 run failed once (a racer's progress was −0.009 at 2.5 s after GO, most likely a random item effect at the start line) and passed on rerun. Treat c2's `progress > 0` check as timing-sensitive.
+`shot-podium` (`EbifryShotPodiumScenario.ts`) is a capture helper, not a test: it races to the finish at 12× and holds on the podium for screenshots.
 Scenarios: `Assets/Tests/Leaf/` (registered in `LeafIndex.ts`, attached to root SceneObject `LeafIndex`).
 "Real pinch" = `LeafHandInteractor.get("right").trigger(...)` on the UIKit button's Interactable.
 

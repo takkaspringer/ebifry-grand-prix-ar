@@ -119,3 +119,21 @@ This part is for you, after CLAD finishes.
 5. **Label what you know.** Write "logic proven" next to anything the tests and preview show working, and "feel unproven" next to anything only real glasses could tell you (comfort over time, real hand tracking, real recognition).
 6. **Fix with design notes, not code.** Tell your agent what to change in design terms, for example: "Move the step card 15 cm lower and next to the pan. Make the Next button twice as big. Re-run the tests." If a fix takes under a minute, like nudging a panel, do it yourself in the scene.
 7. **Submit.** Record a video under 3 minutes of your Lens in the preview, public on YouTube. Make your repo public with your Lens Studio project and this `devpost/` folder. Details are on the hackathon site: https://learn-specs.devpost.com/resources
+
+
+---
+## Post-build addendum — photoreal polish (2026-12-07)
+This addendum does not change the approved brief above. It records what was polished after the build.
+
+- **Visuals:**
+  - Meshy photoreal ebi-fry, fountain tower, bandstand, sakura and trophy, optimized in Blender.
+  - CC0 PBR ground, a code-built stone podium and a dark walnut table.
+  - Title fix and control-panel placement.
+- **Unchanged:** the race simulation, items, selection, standings, scale/move/reset, RETRY and the 5 LEAF tests (still pass).
+- **Link with the normal (Unity/web) version: investigated only, not implemented.**
+  - The normal version's Node server (`Server/lib/sim.js`) already broadcasts `{t:'state', st, rt, cd, laps, r:[{x, z, h, sp, lap, rk, it, fin…}]}` snapshots (per-racer position and heading in course metres) over WebSocket.
+  - It can be exposed over HTTPS/WSS with `PUBLIC_URL` (for example a Cloudflare tunnel).
+  - It uses the same `course.json` the Lens' `CourseData.ts` was converted from.
+  - A future "Live Spectator" Lens mode could open a `wss://` socket (Specs InternetModule / WebSocket), follow the state messages, and map each racer's course x/z onto the Lens diorama with the same transform `CourseData.ts` uses.
+  - That needs: a spectator-only message on the server, a stable public WSS URL, and Specs device testing.
+  - Effort is estimated at 1–2 days. It is left as future work and is not claimed anywhere in the submission.

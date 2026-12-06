@@ -89,6 +89,7 @@ export class EbifryGPBoardsUI extends BaseScriptComponent {
   // Labels
   private titleLabel: ElementContent | null = null
   private subtitleLabel: ElementContent | null = null
+  private creditLabel: ElementContent | null = null
   private instructionsLabel: ElementContent | null = null
   private lapLabel: ElementContent | null = null
   private lapTimeLabel: ElementContent | null = null
@@ -174,25 +175,30 @@ export class EbifryGPBoardsUI extends BaseScriptComponent {
   }
 
   private buildTitle(root: SceneObject): void {
-    const size = new vec2(18, 6)
-    const h = this.makeHost(root, size, UI_THEME.plate, true, FlexDirection.Column, 0.2, 0.4)
+    const size = new vec2(19, 7)
+    const h = this.makeHost(root, size, UI_THEME.plate, true, FlexDirection.Column, 0.15, 0.4)
     this.titleHost = h.host
-    const w = size.x - 1.0
+    const w = size.x - 1.2
     this.titleLabel = createLabel(h.content, "Title", "EBIFRY GRAND PRIX AR", {
-      size: new vec2(w, 1.6),
-      textSize: 62,
+      size: new vec2(w, 1.5),
+      textSize: 50,
       color: UI_THEME.textAccent
     })
-    this.subtitleLabel = createLabel(h.content, "Subtitle", "Tsuruma Park Circuit", {
+    this.subtitleLabel = createLabel(h.content, "Subtitle", "Tsuruma Park Table Race", {
       size: new vec2(w, 0.9),
-      textSize: 38,
+      textSize: 34,
       color: UI_THEME.text
+    })
+    this.creditLabel = createLabel(h.content, "Credit", "Created by Kato / 果糖", {
+      size: new vec2(w, 0.7),
+      textSize: 22,
+      color: UI_THEME.textMuted
     })
     this.instructionsLabel = createLabel(
       h.content,
       "Instructions",
       "Pinch START to race. Pinch a marker or a standings row to follow a racer. +/- to resize, drag the handle to move.",
-      {size: new vec2(w, 3.2), textSize: 20, color: UI_THEME.textMuted}
+      {size: new vec2(w, 2.4), textSize: 20, color: UI_THEME.textMuted}
     )
     h.flex.refreshChildren()
   }

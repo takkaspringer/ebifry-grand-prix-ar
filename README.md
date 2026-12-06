@@ -3,7 +3,7 @@
 A Snap **Specs** Lens built for the **Learn AR with SPECS** hackathon.
 Creator: 果糖 / Kato
 
-Your table becomes a miniature race venue. A 30 × 20 cm diorama of a spring park circuit, inspired by Tsuruma Park in Nagoya, sits fixed in space on the table in front of you. Four CPU *ebi-fry* (golden fried shrimp) racers slide around it for 3 laps. They pick up random items, overtake each other, and finish on a 3D podium. You watch from any angle by moving your head and body, and you control everything with a one-hand pinch.
+Your table becomes a miniature race venue. A 30 × 20 cm diorama of a spring park circuit, inspired by Tsuruma Park in Nagoya, sits fixed in space on the table in front of you. Four photoreal CPU *ebi-fry* (golden fried shrimp) racers slide around it for 3 laps. They pick up random items, overtake each other, and finish on a stone podium with a gold trophy. You watch from any angle by moving your head and body, and you control everything with a one-hand pinch.
 
 > **Preview note:** No Specs device was available. Everything below was built and checked in the Lens Studio Preview (Interactive, SPECS 27 stereo). The preview has no real table detection, so the Lens uses a clearly labelled **virtual table** stand-in, as the approved design brief specifies. Real-surface detection is **not implemented**.
 
@@ -32,16 +32,26 @@ See `devpost/LEAF_RESULTS.md` for the automated LEAF test results for each done 
 | `Assets/Scripts/EbifryGPCourseBuilder.ts`, `EbifryGPRacerVisuals.ts` | Code-built road, kerbs and table; racers, rings, trails, FX, podium |
 | `Assets/Scripts/EbifryGP*UI.ts`, `UIKitHelpers.ts` | Spatial UI (UIKit + InteractionKit) |
 | `Assets/Scripts/Data/CourseData.ts` | Course centreline, item box positions, landmarks, item table |
-| `Assets/GeneratedMeshes/` | Landmark props (Lens Studio SPECS text-to-3D) |
+| `Assets/Models/` | Photoreal racer, fountain, bandstand, sakura and trophy (Meshy, Blender-optimized) |
+| `Assets/Textures/`, `Assets/Materials/` | CC0 PBR ground (ambientCG): asphalt, grass, paving, stone |
+| `Assets/GeneratedMeshes/` | Other landmark props (Lens Studio SPECS text-to-3D) |
+| `tools/blender/` | Headless Blender scripts: decimate / orient / downscale GLBs, preview renders |
 | `Assets/GeneratedSFX/` | Sound effects and music (local algorithmic synthesis) |
-| `Assets/Imported/Ebifry.glb` | The creator's own ebi-fry racer model |
+| `Assets/Imported/Ebifry.glb` | The creator's original ebi-fry model (fallback) |
 | `devpost/` | Approved design brief, LEAF results, submission documents |
 | `.clad/` | CLAD build-step records (plan, assets, scripts, bootstrap, audit) |
 
 ## How it was made
 Planned with the Devpost Learn **plan-lens** skill (`devpost/design-brief.md`). Built with Snap's **CLAD** agents in Claude Code through the **Lens Studio MCP** in Lens Studio 5.25.1, using **InteractionKit 4.0.0** and **UIKit 4.0.0**. Tested with **LEAF**. See `devpost/ASSETS_AND_LICENSES.md` for where every asset came from and what to disclose.
 
-## Screenshots (real Lens Studio Preview captures)
+## Photoreal polish (2026-12-07)
+Photoreal ebi-fry racers with real panko, a realistic fountain tower, a Sogakudo-style bandstand and sakura (Meshy, optimised to 2–6k tris). Also new: CC0 PBR asphalt with white lines, grass, paving and a stone plinth; blue/white barriers; a stone podium with a gold trophy. See `devpost/BEFORE_AFTER.md`, `ASSET_MANIFEST.md` and `PERFORMANCE_REPORT.md`.
+
+| Pre-race | Racing | Finish |
+|---|---|---|
+| ![](devpost/media/before_after/after_01_prerace.png) | ![](devpost/media/before_after/after_02_racing_selected.png) | ![](devpost/media/before_after/after_03_finish_podium.png) |
+
+## Screenshots from the first build
 | Pre-race | Racing (P1 selected, Giant Ebifry active) | Finish |
 |---|---|---|
 | ![](devpost/media/01_prerace.png) | ![](devpost/media/02_racing_selected.png) | ![](devpost/media/03_finish_podium.png) |

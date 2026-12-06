@@ -12,9 +12,17 @@ Record only the real Lens Studio Preview (Interactive, SPECS device). Use the Pr
 | 1:25–1:45 | Click a racer marker: ring, trail, info card. An item pop-up fires | "Pick your favourite. Random items, Boost, Lemon Shock, Tartar Trap and more, change the race every time." |
 | 1:45–2:00 | FINAL LAP banner | "Final lap!" |
 | 2:00–2:20 | Finish: results, podium, confetti; click RETRY | "Results, podium, and an instant rematch." |
-| 2:20–2:30 | End card | "Planned with plan-lens. Built with CLAD and the Lens Studio MCP. Tested with LEAF. Preview uses a virtual table stand-in." |
+| 2:20–2:30 | End card | "Planned with plan-lens. Built with CLAD and the Lens Studio MCP. Tested with LEAF. Models by Meshy and Lens Studio text-to-3D, CC0 textures from ambientCG. Shown in Lens Studio Preview on a virtual table." |
 
 Notes
 - Say "inspired by" for real landmarks. Don't show the STATION Ai name or logo (none are in the scene).
 - Don't claim real table detection or Unity/phone sync. Neither is implemented.
 - A full race takes about 80 s at normal speed. To fit the video, cut between the start, mid-race and the finish.
+
+## Subtitles (English, burn in or upload as .srt)
+Use the narration column word for word as the subtitle lines, one row per subtitle.
+
+## Recording tips
+- Use Preview 1 with the Evening Outdoor scene: the diorama reads best against the dark background.
+- Hide the LEAF overlay: drive the race by clicking START yourself rather than running LEAF scenarios while recording.
+- Don't show or describe the normal-version (phone/Unity) link. It is future work.

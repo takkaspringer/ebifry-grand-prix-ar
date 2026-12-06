@@ -21,7 +21,8 @@ export function log(msg: string): void {
 
 // ---------------------------------------------------------------------------
 // Fixed internal assets (not Inspector-swappable).
-export const EBIFRY_PREFAB = requireAsset("../Imported/Ebifry.glb") as ObjectPrefab;
+// Photoreal racer (Meshy image-to-3D, Blender-optimised 3.5k tris; nose +Z, tail -Z). Old procedural model: ../Imported/Ebifry.glb
+export const EBIFRY_PREFAB = requireAsset("../Models/EbifryReal.glb") as ObjectPrefab;
 export const ITEM_BOX_PREFAB = requireAsset("../GeneratedMeshes/ItemBox.glb") as ObjectPrefab;
 
 // ---------------------------------------------------------------------------
@@ -43,15 +44,15 @@ export const SCENE = {
 // Authored prop wrappers under DioramaRoot/Props (each has a <Name>Mesh child). r = footprint radius cm.
 export const PROP_WRAPPERS: { name: string; r: number; nudge: boolean }[] = [
     { name: "StartFinishGate", r: 0, nudge: false }, // straddles the road on purpose
-    { name: "FountainTower", r: 1.3, nudge: true },
-    { name: "SogakudoBandstand", r: 1.2, nudge: true },
+    { name: "FountainTower", r: 1.5, nudge: true },
+    { name: "SogakudoBandstand", r: 1.4, nudge: true },
     { name: "RoseFlowerBed_0", r: 1.2, nudge: true },
     { name: "RoseFlowerBed_1", r: 1.2, nudge: true },
     { name: "ArchedBridge", r: 0, nudge: false }, // sits on the pond, never on the road
-    { name: "SakuraTree_0", r: 1.0, nudge: true },
-    { name: "SakuraTree_1", r: 1.0, nudge: true },
-    { name: "SakuraTree_2", r: 1.0, nudge: true },
-    { name: "SakuraTree_3", r: 1.0, nudge: true },
+    { name: "SakuraTree_0", r: 1.3, nudge: true },
+    { name: "SakuraTree_1", r: 1.3, nudge: true },
+    { name: "SakuraTree_2", r: 1.3, nudge: true },
+    { name: "SakuraTree_3", r: 1.3, nudge: true },
     { name: "KokaidoHall", r: 1.8, nudge: true },
     { name: "LibraryBuilding", r: 1.7, nudge: true },
     { name: "StationAiTower", r: 0, nudge: false }, // off the base
@@ -420,13 +421,21 @@ export class MeshKit {
     private verts: number[] = [];
     private idx: number[] = [];
     private n = 0;
+    /** > 0: also emit texture0 UVs, planar-projected from position (cm * uvScale) for tiled PBR materials. */
+    private uvScale = 0;
 
-    static createBuilder(): MeshBuilder {
-        const b = new MeshBuilder([
+    constructor(uvScale: number = 0) {
+        this.uvScale = uvScale;
+    }
+
+    static createBuilder(withUV: boolean = false): MeshBuilder {
+        const attrs: any[] = [
             { name: "position", components: 3 },
             { name: "normal", components: 3, normalized: true },
             { name: "color", components: 4 },
-        ]);
+        ];
+        if (withUV) attrs.push({ name: "texture0", components: 2 });
+        const b = new MeshBuilder(attrs);
         b.topology = MeshTopology.Triangles;
         b.indexType = MeshIndexType.UInt16;
         return b;
@@ -444,6 +453,13 @@ export class MeshKit {
 
     addVertex(px: number, py: number, pz: number, nx: number, ny: number, nz: number, c: vec4): number {
         this.verts.push(px, py, pz, nx, ny, nz, c.r, c.g, c.b, c.a);
+        if (this.uvScale > 0) {
+            const k = this.uvScale;
+            const ax = Math.abs(nx), ay = Math.abs(ny), az = Math.abs(nz);
+            if (ay >= ax && ay >= az) this.verts.push(px * k, pz * k);
+            else if (ax >= az) this.verts.push(pz * k, py * k);
+            else this.verts.push(px * k, py * k);
+        }
         return this.n++;
     }
 
@@ -596,7 +612,7 @@ export class MeshKit {
 
     /** Build a static RenderMesh from the accumulated data. */
     build(): RenderMesh {
-        const b = MeshKit.createBuilder();
+        const b = MeshKit.createBuilder(this.uvScale > 0);
         b.appendVerticesInterleaved(this.verts);
         b.appendIndices(this.idx);
         b.updateMesh();

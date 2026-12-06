@@ -305,7 +305,9 @@ export class RacerVisuals {
                     rmv.addMaterial(clones[m]);
                     try {
                         const pass = clones[m].mainPass;
-                        const bc = (pass as any).baseColor as vec4;
+                        // glTF PBR materials (photoreal racer) expose baseColorFactor; legacy ones baseColor.
+                        let bc = (pass as any).baseColorFactor as vec4;
+                        if (!bc || bc.r === undefined) bc = (pass as any).baseColor as vec4;
                         if (bc && bc.r !== undefined) {
                             passes.push(pass);
                             bases.push(new vec4(bc.r, bc.g, bc.b, bc.a));
@@ -329,11 +331,14 @@ export class RacerVisuals {
         for (let k = 0; k < passes.length; k++) {
             try {
                 const b = bases[k];
-                (passes[k] as any).baseColor = new vec4(
+                const c = new vec4(
                     b.r + (b.r * ICY.r - b.r) * amt,
                     b.g + (b.g * ICY.g - b.g) * amt,
                     b.b + (b.b * ICY.b - b.b) * amt,
                     b.a);
+                const ps = passes[k] as any;
+                if (ps.baseColorFactor !== undefined) ps.baseColorFactor = c;
+                else ps.baseColor = c;
             } catch (e) {
                 // ignore
             }
@@ -430,7 +435,8 @@ export class RacerVisuals {
         const s = this.cfg.racerScale * this.smScale[i];
         const tr = this.visualObjs[i].getTransform();
         tr.setLocalScale(new vec3(s, s, s));
-        tr.setLocalPosition(new vec3(0, -4.7 * s, 9.6 * s));
+        // EbifryReal.glb: belly at 4.7 model units, centred on Z (old procedural model needed +9.6 on Z).
+        tr.setLocalPosition(new vec3(0, -4.7 * s, 0));
     }
 
     private spawnTailSpark(i: number, boost: boolean): void {

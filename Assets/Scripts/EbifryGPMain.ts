@@ -35,7 +35,7 @@ import {
 } from "./EbifryGPSceneContracts";
 import { RaceSim } from "./EbifryGPRaceSim";
 import { ItemSystem } from "./EbifryGPItems";
-import { buildCourse } from "./EbifryGPCourseBuilder";
+import { buildCourse, buildPodiumSteps } from "./EbifryGPCourseBuilder";
 import { RacerVisuals } from "./EbifryGPRacerVisuals";
 import { EbifryGPAudioController } from "./EbifryGPAudioController";
 import { EbifryGPDioramaController } from "./EbifryGPDioramaController";
@@ -315,6 +315,7 @@ export class EbifryGPMain extends BaseScriptComponent {
             cfg: this.makeVisualConfig(),
         });
         this.visuals.build(this.sim, this.items);
+        buildPodiumSteps(podiumRoot, this.vertexColorMaterial);
     }
 
     private makeSimConfig(): SimConfig {
@@ -445,7 +446,7 @@ export class EbifryGPMain extends BaseScriptComponent {
         if (this.boardsUI) {
             this.boardsUI.showTitle(
                 "EBIFRY GRAND PRIX AR",
-                "Tsuruma Park Circuit",
+                "Tsuruma Park Table Race",
                 "Pinch START to race. Pinch a racer or a row to follow it. - / + scales, drag the handle to move."
             );
             this.boardsUI.setLapTimeVisible(false);

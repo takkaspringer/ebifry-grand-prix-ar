@@ -9,7 +9,9 @@ The official pages returned 403 to automated fetches, so check every item agains
 | Built with CLAD + Lens Studio MCP | ✅ `.clad/steps/*.json` records every build step |
 | Runs in Lens Studio Preview | ✅ checked (Interactive, SPECS) |
 | LEAF tests for the done criteria | ✅ 5/5 PASS (`devpost/LEAF_RESULTS.md`) |
-| Preview screenshots | ✅ `devpost/media/*.png` |
+| Preview screenshots | ✅ `devpost/media/*.png` + before/after in `devpost/media/before_after/` |
+| Photoreal polish docs | ✅ `BEFORE_AFTER.md`, `ASSET_MANIFEST.md`, `PERFORMANCE_REPORT.md`, `MESHY_CREDIT_LOG.md` |
+| Lens size within the Specs limit | ⚠️ **not measured**: check in Lens Studio's Publish panel (see `PERFORMANCE_REPORT.md`) |
 | English description | ✅ `devpost/DESCRIPTION_EN.md` (paste into Devpost) |
 | README / tech overview | ✅ `README.md` |
 | Asset licenses + pre-existing work / AI disclosure | ✅ `devpost/ASSETS_AND_LICENSES.md` (check against the rules) |
@@ -23,7 +25,7 @@ The official pages returned 403 to automated fetches, so check every item agains
    ```
    cd "E:\game\mirai undokai\Learn_AR_with_SPECS\Learn_AR_with_SPECS"
    git remote add origin https://github.com/<you>/ebifry-grand-prix-ar.git
-   git push -u origin main
+   git push -u origin main --tags
    ```
    `.gitignore` already excludes `.mcp.json`, `.claude/`, `.codex/`, `.cursor/`, `.vscode/`, `Cache/`, `Workspaces/` and reference images.
    If git says "dubious ownership", run once: `git config --global --add safe.directory "E:/game/mirai undokai/Learn_AR_with_SPECS/Learn_AR_with_SPECS"`.
@@ -34,4 +36,5 @@ The official pages returned 403 to automated fetches, so check every item agains
 - No real table or surface detection. The preview uses a labelled virtual table.
 - Not tested on a Specs device. Comfort, hand tracking and readability on real glasses are unproven.
 - Spatial audio is off (regular SFX). There is no Japanese UI toggle.
-- No Unity or phone live sync.
+- No Unity or phone live sync. Feasibility notes are in `design-brief.md` → "Post-build addendum".
+- Meshy model ownership: confirm against Meshy's current terms (paid plan).
