@@ -54,3 +54,6 @@ The official pages returned 403 to automated fetches, so check every item agains
 
 ## Observed during recording (not fixed: no code changes after rc2)
 - After pinching RETRY, the diorama scale sometimes drops to 0.75× (log: `state=PreRace` followed by `scale 0.75`). The RETRY pinch appears to also reach the "−" scale button that appears in the same place. Post-submission fix: ignore scale input for ~0.5 s after RETRY, or move the buttons apart.
+
+## Lens size (measured 2026-12-08 02:35 JST)
+Lens Studio → Project Settings → General → Lens Size (target platform SPECS): **Used 19.37 MB of 25 MB** (SnapML 0.00 MB of 10 MB). Within the SPECS limit (25 MB). No Lens was published.

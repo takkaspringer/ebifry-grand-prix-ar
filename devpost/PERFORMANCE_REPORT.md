@@ -15,7 +15,9 @@
 Uncompressed texture memory of the new models and ground sets is about 53 MB as RGBA8. Lens Studio compresses textures for the device, so the real figure is lower, but it has **not been measured**. If the device runs slowly, the first steps are to drop the fountain and Sogakudo textures to 512 (`tools/blender/optimize_glb.py --tex 512`) and then the SPECS item-box mesh.
 
 ## Lens size
-**Not measured.** The Lens Studio MCP has no Publish / Project Info panel, and the Editor API has no export call that reports the bundle size. A Specs publish was not run.
+**Measured 2026-12-08 in Lens Studio Project Settings (SPECS): 19.37 MB of the 25 MB SPECS limit.** The notes below were written before the measurement.
+
+**(Earlier) Not measured.** The Lens Studio MCP has no Publish / Project Info panel, and the Editor API has no export call that reports the bundle size. A Specs publish was not run.
 
 Audio was reduced on 2026-12-07 (rc2): every WAV went from 44.1 kHz stereo to 22.05 kHz mono with the same file names and asset IDs. Total audio went from 8.9 MB to **2.2 MB**. The originals are kept outside the repo in `SFX_original_44k/`.
 
