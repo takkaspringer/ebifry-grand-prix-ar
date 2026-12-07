@@ -44,3 +44,13 @@ The official pages returned 403 to automated fetches, so check every item agains
 - Secret scan of tracked files: no keys/tokens. `spk_debug_key.pem`, `ls-live-instance.json`, `.mcp.json`, `.claude/` are git-ignored.
 - **Lens size: still not measured** (no MCP/Editor API call reports it). How to check: Lens Studio → top-right **Publish / Send to Specs** (or File → Export) → the dialog/Project Info shows the Lens size and any "over the limit" warning. If it is over, follow the steps in `PERFORMANCE_REPORT.md`.
 - Specs device: not tested. Live sync with the normal (phone) version: not implemented.
+
+## SUBMITTED — 2026-12-08 02:31 JST (before the 07:00 JST deadline)
+- Devpost project: https://devpost.com/software/ebifry-grand-prix-ar-tsuruma-park-table-race (submitted to Learn AR with SPECS; editable until the deadline)
+- Demo video (YouTube, Public, 2:42): https://youtu.be/M0S4sh0trKY — screen recording of Lens Studio Preview 1 (Interactive, SPECS 27, Evening Outdoor) driven through the Lens Studio MCP; edited with FFmpeg; English captions; audio = the Lens's own synthesized music/SFX (no third-party music)
+- Repository: https://github.com/takkaspringer/ebifry-grand-prix-ar
+- Local copies: `E:\game\mirai undokai\Submission\Learn_AR_with_SPECS\` (MP4, SRT, thumbnail, YouTube/Devpost texts; raw takes in `raw/`, not in git)
+- Official rules read in the browser on 2026-12-08: video < 3 min, must show the Lens running in the Lens Studio preview, public on YouTube, no unlicensed music; repo must contain the Lens Studio project and the `devpost/` folder; disclose pre-existing work. Specs hardware is not required.
+
+## Observed during recording (not fixed: no code changes after rc2)
+- After pinching RETRY, the diorama scale sometimes drops to 0.75× (log: `state=PreRace` followed by `scale 0.75`). The RETRY pinch appears to also reach the "−" scale button that appears in the same place. Post-submission fix: ignore scale input for ~0.5 s after RETRY, or move the buttons apart.
