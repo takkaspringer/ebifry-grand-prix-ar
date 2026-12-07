@@ -1,7 +1,7 @@
 # EBIFRY GRAND PRIX AR — Tsuruma Park Table Race
 
 A Snap **Specs** Lens built for the **Learn AR with SPECS** hackathon.
-Creator: 果糖 / Kato
+Creator: **Kato / 果糖**
 
 Your table becomes a miniature race venue. A 30 × 20 cm diorama of a spring park circuit, inspired by Tsuruma Park in Nagoya, sits fixed in space on the table in front of you. Four photoreal CPU *ebi-fry* (golden fried shrimp) racers slide around it for 3 laps. They pick up random items, overtake each other, and finish on a stone podium with a gold trophy. You watch from any angle by moving your head and body, and you control everything with a one-hand pinch.
 
@@ -55,3 +55,13 @@ Photoreal ebi-fry racers with real panko, a realistic fountain tower, a Sogakudo
 | Pre-race | Racing (P1 selected, Giant Ebifry active) | Finish |
 |---|---|---|
 | ![](devpost/media/01_prerace.png) | ![](devpost/media/02_racing_selected.png) | ![](devpost/media/03_finish_podium.png) |
+
+## Submission documents
+`devpost/DEVPOST_FORM_EN.md` (every Devpost field), `devpost/DESCRIPTION_EN.md`, `devpost/design-brief.md` (plan-lens), `devpost/LEAF_RESULTS.md` (5/5 PASS in Preview), `devpost/ASSETS_AND_LICENSES.md`, `devpost/DEMO_VIDEO_SCRIPT.md` + `devpost/demo_subtitles.srt`.
+
+## Status and honesty notes
+- Built and tested in the Lens Studio Preview only; **not tested on a Specs device**. No real table detection (labelled virtual table).
+- The creator's separate paper-plate phone racing game (EBIFRY GRAND PRIX, web/Unity) is finished on its own. **A live link from that game to this Lens is not implemented** (future work).
+
+## License
+Code © 2026 Kato / 果糖. Third-party and AI-generated assets keep their own terms (see `devpost/ASSETS_AND_LICENSES.md`); ambientCG textures are CC0.

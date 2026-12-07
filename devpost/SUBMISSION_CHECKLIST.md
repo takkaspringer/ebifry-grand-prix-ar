@@ -12,11 +12,11 @@ The official pages returned 403 to automated fetches, so check every item agains
 | Preview screenshots | ✅ `devpost/media/*.png` + before/after in `devpost/media/before_after/` |
 | Photoreal polish docs | ✅ `BEFORE_AFTER.md`, `ASSET_MANIFEST.md`, `PERFORMANCE_REPORT.md`, `MESHY_CREDIT_LOG.md` |
 | Lens size within the Specs limit | ⚠️ **not measured** (the source assets are about 16 MB after the audio cut in rc2). Check it in Lens Studio's Publish panel; see `PERFORMANCE_REPORT.md` |
-| English description | ✅ `devpost/DESCRIPTION_EN.md` (paste into Devpost) |
+| English description | ✅ `devpost/DESCRIPTION_EN.md` + every form field in `devpost/DEVPOST_FORM_EN.md` (title, tagline, who it's for, why AR, how built, LEAF, learnings, tech, assets, next) |
 | README / tech overview | ✅ `README.md` |
 | Asset licenses + pre-existing work / AI disclosure | ✅ `devpost/ASSETS_AND_LICENSES.md` (check against the rules) |
 | Git repository with the Lens Studio project + `devpost/` | ⚠️ local repo committed; **you push it** (see below) |
-| Demo video under 3 min, **public** on YouTube | ❌ **you record it** (`devpost/DEMO_VIDEO_SCRIPT.md`) |
+| Demo video under 3 min, **public** on YouTube | ❌ **you record it**: steps in `devpost/DEMO_VIDEO_SCRIPT.md` → "Recording procedure", subtitles `devpost/demo_subtitles.srt` |
 | Devpost form + final submission | ❌ **you do it** |
 
 ## Your remaining steps
@@ -38,3 +38,9 @@ The official pages returned 403 to automated fetches, so check every item agains
 - Spatial audio is off (regular SFX). There is no Japanese UI toggle.
 - No Unity or phone live sync. Feasibility notes are in `design-brief.md` → "Post-build addendum".
 - Meshy model ownership: confirm against Meshy's current terms (paid plan).
+
+## Final check 2026-12-08 01:35 JST
+- Lens starts in the Headless Preview with no errors (only 2 UIKit deprecation warnings); LEAF plugin/package ready; 5 scenarios registered. Code unchanged since rc2, so LEAF 5/5 from `LEAF_RESULTS.md` stands (not re-run).
+- Secret scan of tracked files: no keys/tokens. `spk_debug_key.pem`, `ls-live-instance.json`, `.mcp.json`, `.claude/` are git-ignored.
+- **Lens size: still not measured** (no MCP/Editor API call reports it). How to check: Lens Studio → top-right **Publish / Send to Specs** (or File → Export) → the dialog/Project Info shows the Lens size and any "over the limit" warning. If it is over, follow the steps in `PERFORMANCE_REPORT.md`.
+- Specs device: not tested. Live sync with the normal (phone) version: not implemented.

@@ -26,3 +26,20 @@ Use the narration column word for word as the subtitle lines, one row per subtit
 - Use Preview 1 with the Evening Outdoor scene: the diorama reads best against the dark background.
 - Hide the LEAF overlay: drive the race by clicking START yourself rather than running LEAF scenarios while recording.
 - Don't show or describe the normal-version (phone/Unity) link. It is future work.
+
+## Recording procedure (final, 2026-12-08) — about 15 minutes
+1. Lens Studio: open `Learn_AR_with_SPECS.esproj`. Preview 1 → **Interactive**, device **SPECS**, scene **Evening Outdoor**. Close the LEAF panel overlay.
+2. Click the Preview's refresh button so the Lens starts in the pre-race state.
+3. Start the recorder on the Preview panel only (Windows: Win+Alt+R records the active window; OBS "Window capture" of Lens Studio cropped to the Preview is better). Record at 1080p if possible.
+4. Take the shots in this order, in one take or several clips (cut later):
+   1. 10 s still on the title card + diorama.
+   2. 15 s walk-around: hold right mouse button to look, WASD to move, Q/E up/down. Pass the fountain tower, bandstand, sakura, rose beds and pond.
+   3. 10 s: click − then +, drag the MOVE handle, click RESET.
+   4. Click START. Keep the 3-2-1-GO.
+   5. 30 s racing: lean in at the fountain curve (W towards the table).
+   6. Click a racer marker (ring, trail, info card). Wait for an item pop-up. Click the same marker again to deselect.
+   7. Keep recording until the FINAL LAP banner (about 55 s after GO) and the finish, podium and confetti (about 80 s after GO).
+   8. Click RETRY, show the pre-race state for 2 s. Stop.
+5. Edit to about 2:30 (Clipchamp, which ships with Windows, is enough): keep the order above, cut the middle of the race, add `demo_subtitles.srt` (or type the lines) and optionally read the narration.
+6. Optional 0:05–0:10 background shot near the end: a still of the creator's companion paper-plate phone game with the caption from the SRT ("separate game — not connected to this Lens"). Do **not** show it as a live link.
+7. Export MP4, upload to YouTube as **Public** (title: "EBIFRY GRAND PRIX AR — Tsuruma Park Table Race | Learn AR with SPECS"), and paste the URL into Devpost.

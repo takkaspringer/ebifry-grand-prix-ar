@@ -1,0 +1,43 @@
+1
+00:00:00,000 --> 00:00:06,000
+EBIFRY GRAND PRIX AR — turn your table into a miniature racing stadium.
+
+2
+00:00:06,000 --> 00:00:12,000
+Recorded in the Lens Studio Preview for Snap Specs (virtual table stand-in).
+
+3
+00:00:12,000 --> 00:00:30,000
+A spring park circuit inspired by Tsuruma Park, Nagoya, fixed in space on the table. Walk around it and watch from any angle.
+
+4
+00:00:30,000 --> 00:00:40,000
+Resize it, move it, reset it, all with one-hand pinches.
+
+5
+00:00:40,000 --> 00:00:55,000
+Pinch START. Three, two, one, GO!
+
+6
+00:00:55,000 --> 00:01:25,000
+Four fried shrimp, no wheels, sliding nose-first. Different pace, real overtakes, sparks on every drift.
+
+7
+00:01:25,000 --> 00:01:45,000
+Pick your favourite to follow it. Random items, Boost, Lemon Shock, Tartar Trap and more, change the race every time.
+
+8
+00:01:45,000 --> 00:02:00,000
+Final lap!
+
+9
+00:02:00,000 --> 00:02:15,000
+Results, a 3D podium with a gold trophy, and an instant rematch with RETRY.
+
+10
+00:02:15,000 --> 00:02:22,000
+Background: the creator's separate paper-plate phone racing game. It is NOT connected to this Lens yet; a live AR spectator link is future work.
+
+11
+00:02:22,000 --> 00:02:30,000
+Planned with plan-lens. Built with CLAD and the Lens Studio MCP. Tested with LEAF (5/5). By Kato / 果糖.
